@@ -5,18 +5,64 @@
 
 | General Metanorma | |
 | General Relaton | |
-| ISO | |
-| IEC | | 
+| ISO |  |
+| IEC |Demonstration, *Oct 30* | Terminology use, *Feb*
 | GB | | 
 | CSAND | | 
 | CSD | | 
 | IETF | | 
-| ITU | | 
+| ITU | Review of implementation to date against 3 docs, *Oct 30* | 
 | M3D | | 
-| NIST | | 
+| NIST | | Local customisation, e.g. 1800 series
 | OGC | | 
 | RSD | | 
 | UN | | 
 | VSD | | 
-| New Prospects | | 
+| New Prospects | | NASA
 |===
+
+= Roster
+
+_Please keep updated with the next fortnight's worth of work you anticipate to be working on. Please order your tasks by priority._
+
+|====
+| Staff | Tasks
+
+| Abu Nashir
+a|
+. Finalise relaton.org service API cache machine metadata
+| Alex
+a|
+. Docker
+| Andrej 
+a|
+. Relaton bugfixes
+. More flavours of Relaton
+. Take up maintenance, relaton.org service API cache machine metadata
+| Anton
+a|
+. Non-Metanorma ITU tasks
+. CSS refactor
+| Manuel 
+a|
+. Finalise ITU document against bugfixes
+. Template enhancement, ISO
+| Michel
+a| 
+| Nermina 
+a|
+. Two new ITU documents
+. Updating existing ITU documents against bugfixes
+| Nick 
+a|
+. ITU bugfixes
+. Reverse_adoc bugfixes
+. Asciimath parsing
+| Paolo
+a| 
+. LaTeX to Metanorma documentation
+| Sebastian
+a|
+| Vasil
+a|
+|====
