@@ -1,0 +1,22 @@
+= Upcoming work
+
+|===
+|Flavour | Short term | Long term
+
+| General Metanorma | |
+| General Relaton | |
+| ISO | |
+| IEC | | 
+| GB | | 
+| CSAND | | 
+| CSD | | 
+| IETF | | 
+| ITU | | 
+| M3D | | 
+| NIST | | 
+| OGC | | 
+| RSD | | 
+| UN | | 
+| VSD | | 
+| New Prospects | | 
+|===
