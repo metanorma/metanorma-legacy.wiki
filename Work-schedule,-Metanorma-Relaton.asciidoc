@@ -50,8 +50,11 @@ a|
 a| 
 | Nermina 
 a|
-. Two new ITU documents
-. Updating existing ITU documents against bugfixes
+. Change numbering for lists using [class=steps] in ITU-T G.650 and Y.3507 recommendations.
+. Convert ITU-T Editing Guidelines.
+. Convert ITU-T A.8 and WTSA Resolution 1. -> This one is currently pending until everything is agreed with ITU.
+. Investigate OSCAL for supplementing requirements model
+. Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
 . ITU bugfixes
