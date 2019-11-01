@@ -39,7 +39,8 @@ a|
 | Andrej 
 a|
 . Relaton bugfixes
-. More flavours of Relaton
+. Create relaton-calconnect gem
+. Update standards.calconnect.org to use new Relaton RXL/YAML
 . Take up maintenance, relaton.org service API cache machine metadata
 | Anton
 a|
