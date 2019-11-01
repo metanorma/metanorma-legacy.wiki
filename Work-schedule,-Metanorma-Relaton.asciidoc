@@ -42,7 +42,7 @@ a|
 . Create relaton-calconnect gem
 . Update standards.calconnect.org to use new Relaton RXL/YAML
 . Implement GitHub Action to build all documents, then upload to published-csd repo
-. Take up maintenance, relaton.org service API cache machine metadata
+. Extract RFC bib fetching / caching / citation functionality from `metanorma-ietf` into `relaton-itu`
 | Anton
 a|
 . Non-Metanorma ITU tasks
