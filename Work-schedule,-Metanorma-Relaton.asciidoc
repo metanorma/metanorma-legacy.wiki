@@ -11,7 +11,7 @@
 | CSAND | | 
 | CSD | | 
 | IETF | | 
-| ITU | Review of implementation to date against 3 docs, *Oct 30* | 
+| ITU |  | 
 | M3D | | 
 | NIST | | Local customisation, e.g. 1800 series
 | OGC | | 
