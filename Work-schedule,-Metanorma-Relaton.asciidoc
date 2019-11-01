@@ -49,8 +49,7 @@ a|
 . CSS refactor
 | Manuel 
 a|
-. Finalise ITU document against bugfixes
-. Template enhancement, ISO
+. Template enhancement, IEC
 | Michel
 a| 
 | Nermina 
