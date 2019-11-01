@@ -33,6 +33,9 @@ a|
 | Alex
 a|
 . Docker
+. Lapidist
+. Github Action migration
+. Some unmerged PRs
 | Andrej 
 a|
 . Relaton bugfixes
