@@ -53,6 +53,8 @@ a|
 | Mikl
 a|
 . Creation of metnoarma-cli windows executable
+. Creation of metnoarma-cli linux binary
+. BUgfixes builds, support
 a| 
 | Nermina 
 a|
