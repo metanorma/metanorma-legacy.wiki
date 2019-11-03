@@ -52,9 +52,9 @@ a|
 . Template enhancement, IEC
 | Mikl
 a|
-. Creation of metnoarma-cli windows executable
-. Creation of metnoarma-cli linux binary
-. BUgfixes builds, support
+. Creation of metnoarma-cli windows executable, integration with github actions CI
+. Creation of metnoarma-cli linux binary, integration with github actions CI
+. Bugfixes builds, support
 a| 
 | Nermina 
 a|
