@@ -51,6 +51,8 @@ a|
 a|
 . Template enhancement, IEC
 | Mikl
+a|
+. Creation of metnoarma-cli windows executable
 a| 
 | Nermina 
 a|
