@@ -50,7 +50,7 @@ a|
 | Manuel 
 a|
 . Template enhancement, IEC
-| Michel
+| Mikl
 a| 
 | Nermina 
 a|
