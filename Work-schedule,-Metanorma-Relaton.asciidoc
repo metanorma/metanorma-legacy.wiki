@@ -66,7 +66,7 @@ a|
 a|
 . ITU bugfixes
 . Reverse_adoc bugfixes
-. Asciimath parsing
+. ISO bugfixes and template support
 | Paolo
 a| 
 . LaTeX to Metanorma documentation
