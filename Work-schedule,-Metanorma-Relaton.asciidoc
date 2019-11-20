@@ -58,8 +58,7 @@ a|
 . Bugfixes builds, support
 | Nermina 
 a|
-. Renaming anchors in all ITU-T documents
-. Convert ITU-T A.8 and WTSA Resolution 1. -> This one is currently pending until everything is agreed with ITU.
+. Convert ITU-T A.8 and WTSA Resolution 1.
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
