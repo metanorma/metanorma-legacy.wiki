@@ -58,7 +58,6 @@ a|
 . Bugfixes builds, support
 | Nermina 
 a|
-. Convert ITU-T A.8 and WTSA Resolution 1.
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
