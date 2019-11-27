@@ -58,6 +58,8 @@ a|
 . Bugfixes builds, support
 | Nermina 
 a|
+. Add document template for Technical Report
+. Add document template for ITU-T/ISO Common Text
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
