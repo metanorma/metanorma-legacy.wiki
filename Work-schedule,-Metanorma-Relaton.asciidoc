@@ -49,9 +49,9 @@ a|
 . CSS refactor
 | Manuel 
 a|
-. Template enhancement, IEC; first pass delivered. Waiting for PR merge approval.
-. Template enhancement, ITU; Waiting for two PR merge approval.
-. Transliteration mapping; work in progress.
+. Template enhancement, IEC -> first pass delivered. Waiting for PR merge approval.
+. Template enhancement, ITU -> Waiting for two PR merge approval.
+. Transliteration mapping -> work in progress.
 | Mikl
 a|
 . Creation of metnoarma-cli windows executable, integration with github actions CI
