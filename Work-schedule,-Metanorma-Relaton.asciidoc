@@ -49,8 +49,9 @@ a|
 . CSS refactor
 | Manuel 
 a|
-. Template enhancement, ISO
 . Template enhancement, IEC
+. Template enhancement, ITU
+. Transliteration mapping
 | Mikl
 a|
 . Creation of metnoarma-cli windows executable, integration with github actions CI
