@@ -38,8 +38,8 @@ a|
 | Andrej 
 a|
 . Relaton bugfixes
-. Create relaton-calconnect gem
-. Update standards.calconnect.org to use new Relaton RXL/YAML
+. Create interoperable-transliteration gem
+. Use grammar hash to track relaton DB version
 . Implement GitHub Action to build all documents, then upload to published-csd repo
 . Extract RFC bib fetching / caching / citation functionality from `metanorma-ietf` into `relaton-ietf`
 | Anton
