@@ -54,9 +54,9 @@ a|
 . Transliteration mapping -> Work in progress.
 | Mikl
 a|
-. Creation of metnoarma-cli windows executable, integration with github actions CI
-. Creation of metnoarma-cli linux binary, integration with github actions CI
-. Bugfixes builds, support
+. reverse_adoc: Rspec for external image references from docx and html
+. reverse_adoc: w2a integration with nokogiri and xlst to parse docx docs instead of libreoffice
+. metanorma-vsd rewrite to use `metanorma-acme` configs
 | Nermina 
 a|
 . Add document template for Technical Report
