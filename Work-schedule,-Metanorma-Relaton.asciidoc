@@ -63,9 +63,7 @@ a|
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
-. ITU bugfixes
-. Reverse_adoc bugfixes
-. ISO bugfixes and template support
+. IETF reimplementation, other work on hold as much as possible
 | Paolo
 a| 
 . LaTeX to Metanorma documentation
