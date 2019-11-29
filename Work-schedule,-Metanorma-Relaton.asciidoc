@@ -32,7 +32,6 @@ a|
 . Finalise relaton.org service API cache machine metadata
 | Alex
 a|
-. Docker
 . Lapidist
 . Github Action migration
 . Some unmerged PRs
