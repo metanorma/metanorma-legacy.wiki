@@ -51,7 +51,7 @@ a|
 . Template enhancement, IEC -> First pass delivered. Waiting for PR merge approval.
 . Template enhancement, ITU -> Waiting for two PR merge approval.
 . Transliteration mapping -> Work in progress.
-. Reference files for ITU Service Publications -> Work in progress.
+. Typesetting .adoc files for ITU Service Publications -> Work in progress.
 | Mikl
 a|
 . reverse_adoc: Rspec for external image references from docx and html - wrote the tests, need to finish w2a integration in order to properly configure github actions.
