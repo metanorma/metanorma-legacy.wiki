@@ -58,7 +58,7 @@ a|
 . metanorma-vsd rewrite to use `metanorma-acme` configs
 | Nermina 
 a|
-. Converting Service Publications Data documents
+. Converting ITUOB documents
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
