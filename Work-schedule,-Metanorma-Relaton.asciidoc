@@ -58,6 +58,10 @@ a|
 | Nermina 
 a|
 . Converting ITUOB documents
+. Converting ISO PDFs to YAML
+. Converting 11E ECE_TRADE_C_CEFACT_2019_09 WP Blockchain Overview to ADOC
+. Converting OGC document samples
+. Implementing Metanorma template repositories for supported SDOs
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
