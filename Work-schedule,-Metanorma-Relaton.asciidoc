@@ -48,10 +48,10 @@ a|
 | Manuel 
 a|
 . Typesetting .adoc files in service-publications-refs -> Delivered. Waiting for PR merge approval.
-. Transliteration mapping -> Work in pause (with one PR in review)
+. Transliteration mapping -> Work in pause (one PR in review)
 . Template enhancement, IEC -> First pass delivered. Waiting for PR merge approval.
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
-. Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress...
+. Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
 | Mikl
 a|
 . reverse_adoc: Rspec for external image references from docx and html - code review, final fixes.
