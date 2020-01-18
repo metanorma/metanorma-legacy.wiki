@@ -54,8 +54,6 @@ a|
 . Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
 | Mikl
 a|
-. reverse_adoc: Rspec for external image references from docx and html - code review, final fixes.
-. packed-mn: windows build, debug and configure build
 . metanorma-vsd rewrite to use `metanorma-acme` configs
 | Nermina 
 a|
