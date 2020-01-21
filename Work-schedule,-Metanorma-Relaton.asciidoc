@@ -54,7 +54,7 @@ a|
 . Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
 | Mikl
 a|
-. metanorma-vsd rewrite to use `metanorma-acme` configs
+. metanorma-acme: rewrite to use config yaml file
 | Nermina 
 a|
 . Converting ITUOB documents
