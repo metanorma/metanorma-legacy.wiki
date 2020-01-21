@@ -57,6 +57,7 @@ a|
 . metanorma-acme: rewrite to use config yaml file
 | Nermina 
 a|
+. Checking PDF vs .doc files (ITU, IEC, ISO, NIST)
 . Converting ITUOB documents
 . Converting ISO PDFs to YAML
 . Converting 11E ECE_TRADE_C_CEFACT_2019_09 WP Blockchain Overview to ADOC
