@@ -47,6 +47,7 @@ a|
 . CSS refactor
 | Manuel 
 a|
+. Checking (and double-checking) PDF vs DOC files.
 . Typesetting .adoc files in service-publications-refs -> Delivered. Waiting for PR merge approval.
 . Transliteration mapping -> Work in pause (one PR in review)
 . Template enhancement, IEC -> First pass delivered. Waiting for PR merge approval.
