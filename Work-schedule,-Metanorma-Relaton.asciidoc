@@ -48,11 +48,11 @@ a|
 | Manuel 
 a|
 . Checking (and double-checking) PDF vs DOC files.
+. Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
 . Typesetting .adoc files in service-publications-refs -> Delivered. Waiting for PR merge approval.
 . Transliteration mapping -> Work in pause (one PR in review)
 . Template enhancement, IEC -> First pass delivered. Waiting for PR merge approval.
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
-. Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
 | Mikl
 a|
 . metanorma-acme: rewrite to use config yaml file
