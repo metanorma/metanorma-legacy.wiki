@@ -47,8 +47,9 @@ a|
 . CSS refactor
 | Manuel 
 a|
-. Checking (and double-checking) PDF vs DOC files.
+. Converting OGCIO document samples -> Work in progress.
 . Converting OGC document samples (https://github.com/metanorma/mn-samples-ogc/issues/9) -> Work in progress.
+. Checking (and double-checking) PDF vs DOC files -> Done.
 . Typesetting .adoc files in service-publications-refs -> Delivered. Waiting for PR merge approval.
 . Transliteration mapping -> Work in pause (one PR in review)
 . Template enhancement, IEC -> First pass delivered. Waiting for PR merge approval.
