@@ -56,7 +56,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma-acme: rewrite to use config yaml file
+. metanorma-acme: documentation for new configuration options, metanorma/metanorma.com#210
 | Nermina 
 a|
 . Checking PDF vs .doc files (ITU, IEC, ISO, NIST)
