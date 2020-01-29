@@ -6,7 +6,7 @@
 | General Metanorma | |
 | General Relaton | |
 | ISO |  |
-| IEC |Demonstration, *Oct 30* | Terminology use, *Feb*
+| IEC | | Terminology use, *Feb*
 | GB | | 
 | CSAND | | 
 | CSD | | 
@@ -68,7 +68,10 @@ a|
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
 | Nick 
 a|
-. IETF reimplementation, other work on hold as much as possible
+. Metanorma import of YAML
+. Facilitating PDF generation
+. ISO styling
+. https://github.com/orgs/metanorma/projects/1
 | Paolo
 a| 
 . LaTeX to Metanorma documentation
@@ -76,4 +79,7 @@ a|
 a|
 | Vasil
 a|
+| Alexander
+a|
+. PDF rollout
 |====
