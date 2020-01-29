@@ -1,3 +1,4 @@
 Welcome to the metanorma wiki!
 
 * https://github.com/metanorma/metanorma/wiki/Work-schedule,-Metanorma-Relaton[Work schedule, Metanorma & Relaton]
+* https://github.com/metanorma/metanorma/wiki/Checklist,-renaming-gems[Checklist, renaming gems]
