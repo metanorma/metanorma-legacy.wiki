@@ -6,4 +6,14 @@ Renaming Metanorma & Relaton gems is disruptive to the entire metanorma stack, a
 ** Redirect old github repository to new repository
 
 * Nick (Metanorma), Andrej (Relaton)
-** 
+** Insert "formerly known as (OLD NAME)" in spec.description of *.gemspec
+** Update spec name in rest of *.gemspec
+** Update spec name in spec README
+** Insert "formerly known as (OLD NAME)" in README
+** Update spec directory names (lib/asciidoctor/SPECNAME, lib/isodoc/SPECNAME, lib/metanorma/SPECNAME, etc)
+** Update references to gem in metanorma-cli gemspec
+** Update references to gem in metanorma.com or relaton.com
+** Update references to gem in metanorma-release readme 
+
+* Alex
+** Update references to gem in ci-master and metanorma-build-scripts
