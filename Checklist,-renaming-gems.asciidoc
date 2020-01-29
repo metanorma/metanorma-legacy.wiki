@@ -1,0 +1,9 @@
+= Checklist, renaming gems
+
+Renaming Metanorma & Relaton gems is disruptive to the entire metanorma stack, and several people need to perform tasks to see it through.
+
+* Ronald
+** Redirect old github repository to new repository
+
+* Nick (Metanorma), Andrej (Relaton)
+** 
