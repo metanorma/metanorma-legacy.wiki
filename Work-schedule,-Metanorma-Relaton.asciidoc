@@ -59,10 +59,8 @@ a|
 . metanorma-acme: documentation for new configuration options, metanorma/metanorma.com#210
 | Nermina 
 a|
-. Checking PDF vs .doc files (ITU, IEC, ISO, NIST)
-. Converting ITUOB documents
-. Converting ISO PDFs to YAML
-. Converting 11E ECE_TRADE_C_CEFACT_2019_09 WP Blockchain Overview to ADOC
+. Double-checking original vs generated .doc files (ITU, IEC, ISO, NIST)
+. Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic). 
 . Converting OGC document samples
 . Implementing Metanorma template repositories for supported SDOs
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
