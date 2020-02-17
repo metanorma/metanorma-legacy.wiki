@@ -14,6 +14,7 @@ Renaming Metanorma & Relaton gems is disruptive to the entire metanorma stack, a
 ** Update references to gem in metanorma-cli gemspec
 ** Update references to gem in metanorma.com or relaton.com
 ** Update references to gem in metanorma-release readme 
+** Update associated metanorma-model-* repository
 
 * Alex
 ** Update references to gem in ci-master and metanorma-build-scripts
