@@ -60,11 +60,10 @@ a|
 . metanorma/metanorma-acme#19: support for different config file name
 | Nermina 
 a|
-. Double-checking original vs generated .doc files (ITU, IEC, ISO, NIST)
 . Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic). 
-. Converting OGC document samples
 . Implementing Metanorma template repositories for supported SDOs
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
+. Double-checking original vs generated .doc files (ITU, IEC, ISO, NIST)
 | Nick 
 a|
 . Metanorma import of YAML
