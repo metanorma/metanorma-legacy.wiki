@@ -54,8 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma/isodoc#112: metanorma-iec scss refactoring
-. metanorma/metanorma-standoc#217: integrate mn-native-pdf into the project
+. metanorma/isodoc#112: metanorma-gb scss refactoring
 | Nermina 
 a|
 . Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic). 
