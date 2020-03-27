@@ -57,10 +57,11 @@ a|
 . metanorma/isodoc#112: metanorma/metanorma-un#36 scss refactoring to use isodoc mixins
 | Nermina 
 a|
+. Comparing PDF vs generated .doc files (ITU, IEC, ISO, OGC)
+. Converting IHO S-63 document.
 . Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic). 
 . Implementing Metanorma template repositories for supported SDOs
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
-. Double-checking original vs generated .doc files (ITU, IEC, ISO, NIST)
 | Nick 
 a|
 . Metanorma import of YAML
