@@ -54,7 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma/isodoc#112: metanorma/metanorma-un#36 scss refactoring to use isodoc mixins
+. metanorma-ogc: fixes for html layout after refactoring
 | Nermina 
 a|
 . Comparing PDF vs generated .doc files (ITU, IEC, ISO, OGC)
