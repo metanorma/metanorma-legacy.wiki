@@ -1,0 +1,57 @@
+This is where we track implementation of document layouts.
+
+[cols="a*",options="header"]
+|===
+|Document flavor | Document stage/layout | HTML | DOC | PDF
+
+|ISO |NP | Y | Y | N
+|ISO |AWI | Y | Y | N
+|ISO |WD | Y | Y | N
+|ISO |CD | Y | Y | N
+|ISO |DIS | Y | Y | N
+|ISO |FDIS | Y | Y | N
+|ISO |PRF | Y | Y | N
+|ISO |PUB | Y | Y | N
+
+|IEC |Draft | Y | Y | Y
+
+|ITU |REC Draft | Y | Y | Y
+|ITU |REC In-force | N | N | N
+|ITU |REC In-force-prepublished | N | N | N
+|ITU |REC Withdrawn | N | N | N
+|ITU |REC Superseded | N | N | N
+|ITU |REC PUB | Y | Y | Y
+
+|ITU |Resolution | Y | Y | Y
+
+|IHO |Draft | N | N | N
+
+|NIST | draft-internal | Y | Y | N
+|NIST | draft-prelim | Y | Y | N
+|NIST | draft-public | Y | Y | N
+|NIST | draft-wip | Y | Y | N
+|NIST | withdrawal-pending | Y | Y | N
+|NIST | withdrawn-draft | Y | Y | N
+|NIST | withdrawn-final | Y | Y | N
+|NIST | PUB | Y | Y | N
+|NIST | retired | Y | Y | N
+
+|CalConnect | PUB | Y | Y | Y
+
+|OGC | Standard | Y | Y | Y
+|OGC | Community standard | Y | Y | Y
+|OGC | Engineering report | Y | Y | Y
+|OGC | Policy | Y | Y | Y
+|OGC | Reference model | Y | Y | Y
+|OGC | Release notes | Y | Y | Y
+|OGC | Test suite | Y | Y | Y
+|OGC | User guide | Y | Y | Y
+|OGC | Other | Y | Y | Y
+
+|IETF | all | Y (via xml2rfc) | N/A | Y (via xml2rfc)
+|UN | Plenary documents | Y | Y | Y
+|UN | UNECE Recommendations | Y | Y | Y
+
+|GB | all | Y | Y | N
+
+|===
