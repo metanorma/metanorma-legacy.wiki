@@ -2,7 +2,7 @@ This is where we track implementation of document layouts.
 
 [cols="a*",options="header"]
 |===
-|Document flavor | Document stage/layout | HTML | DOC | PDF
+|Document flavor | Document stage/layout | HTML | DOC | Native PDF
 
 |ISO |NP | Y | Y | N
 |ISO |AWI | Y | Y | N
