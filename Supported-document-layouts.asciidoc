@@ -49,8 +49,8 @@ This is where we track implementation of document layouts.
 |OGC | Other | Y | Y | Y
 
 |IETF | all | Y (via xml2rfc) | N/A | Y (via xml2rfc)
-|UN | Plenary documents | Y | Y | Y
-|UN | UNECE Recommendations | Y | Y | Y
+|UN | Plenary documents | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_C_CEFACT_2018_6E.pdf[Y]
+|UN | UNECE Recommendations | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_437E_Rec42.pdf[Y]
 
 |GB | all | Y | Y | N
 
