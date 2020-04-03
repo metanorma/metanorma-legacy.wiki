@@ -12,6 +12,11 @@ This is where we track implementation of document layouts.
 |ISO |FDIS |  | Y | Y | N
 |ISO |PRF |  | Y | Y | N
 |ISO |PUB |  | Y | Y | N
+6+|Tasks: +
+https://github.com/metanorma/mn-native-pdf/issues/99[#99 Implement ISO Published layout] +
+https://github.com/metanorma/mn-native-pdf/issues/100[#100 Implement ISO DIS layout] +
+https://github.com/metanorma/mn-native-pdf/issues/101[#101 Applying the new ISO DIS layout to all CD/WD/NP/AWI] +
+https://github.com/metanorma/mn-native-pdf/issues/103[#103 ISO title page should not display "--" if there is no title-main]
 
 |IEC |Draft |  | Y | Y | Y
 
