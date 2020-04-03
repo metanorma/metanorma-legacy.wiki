@@ -49,8 +49,8 @@ This is where we track implementation of document layouts.
 |OGC | Other |  | Y | Y | Y
 
 |IETF | all |  | Y (via xml2rfc) | N/A | Y (via xml2rfc)
-|UN | Plenary documents | https://github.com/metanorma/mn-samples-un/raw/master/reference-docs/ECE_TRADE_C_CEFACT_2018_6E.pdf[Y] | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_C_CEFACT_2018_6E.pdf[Y]
-|UN | UNECE Recommendations | https://github.com/metanorma/mn-samples-un/blob/master/reference-docs/ECE_TRADE_437E_Rec42.pdf[Y]  | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_437E_Rec42.pdf[Y]
+|UN | Plenary documents | https://github.com/metanorma/mn-samples-un/raw/master/reference-docs/ECE_TRADE_C_CEFACT_2018_6E.pdf[Source] | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_C_CEFACT_2018_6E.pdf[Native PDF]
+|UN | UNECE Recommendations | https://github.com/metanorma/mn-samples-un/blob/master/reference-docs/ECE_TRADE_437E_Rec42.pdf[Source]  | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_437E_Rec42.pdf[Native PDF]
 
 |GB | all |  | Y | Y | N
 
