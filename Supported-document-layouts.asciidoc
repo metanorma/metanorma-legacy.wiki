@@ -45,7 +45,7 @@ https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document revi
 |NIST | withdrawal-pending | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawal-pending-cover.docx[Cover page]  | Y | Y | N
 |NIST | withdrawn-draft | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-draft-cover.docx[Cover page] | Y | Y | N
 |NIST | withdrawn-final | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-final-cover.docx[Cover page] | Y | Y | N
-|NIST | PUB |  | Y | Y | N
+|NIST | PUB |  | Y | Y | https://metanorma.gitlab.io/mn-native-pdf-nist/documents/NIST.SP.800-53r4.pdf[Native PDF]
 |NIST | retired | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/retired-draft-cover.docx[Cover page]  | Y | Y | N
 
 6+|Tasks: +
