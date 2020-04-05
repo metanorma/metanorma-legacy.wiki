@@ -47,7 +47,18 @@ https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document revi
 |NIST | withdrawn-final |  | Y | Y | N
 |NIST | PUB |  | Y | Y | N
 |NIST | retired |  | Y | Y | N
-6+|
+
+6+|Tasks: +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/1[#1 Additional NIST PDF cover pages according to status] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/17[#17 Remaining issues of "NIST SP 800-126 Revision 3] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/18[#18 Remaining issues of "NIST.SP.800-90B] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/19[#19 Remaining issues of "NIST 800-126r3] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/20[#20 Remaining issues of "NIST 800-90B] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/21[#21 Remaining issues of "NIST 800-53r4] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/22[#22 Remaining issues of "NIST 800-116r1] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/23[#23 Remaining issues of NIST CSWP] +
+https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/24[#24 Remaining issues of NIST CSWP]
+
 
 |CalConnect | PUB |  | Y | Y | Y
 6+|
