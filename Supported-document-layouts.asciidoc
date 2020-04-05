@@ -38,15 +38,15 @@ https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document revi
 |IHO |Draft |  | N | N | N
 6+|
 
-|NIST | draft-internal |  | Y | Y | N
-|NIST | draft-prelim |  | Y | Y | N
-|NIST | draft-public |  | Y | Y | N
-|NIST | draft-wip |  | Y | Y | N
-|NIST | withdrawal-pending |  | Y | Y | N
-|NIST | withdrawn-draft |  | Y | Y | N
-|NIST | withdrawn-final |  | Y | Y | N
+|NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page]  | Y | Y | N
+|NIST | draft-prelim | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/preliminary-draft-cover.docx[Cover page]  | Y | Y | N
+|NIST | draft-public | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/public-draft-cover.docx[Cover page]  | Y | Y | N
+|NIST | draft-wip | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/wip-draft-cover.docx[Cover page] | Y | Y | N
+|NIST | withdrawal-pending | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawal-pending-cover.docx[Cover page]  | Y | Y | N
+|NIST | withdrawn-draft | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-draft-cover.docx[Cover page] | Y | Y | N
+|NIST | withdrawn-final | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-final-cover.docx[Cover page] | Y | Y | N
 |NIST | PUB |  | Y | Y | N
-|NIST | retired |  | Y | Y | N
+|NIST | retired | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/retired-draft-cover.docx[Cover page]  | Y | Y | N
 
 6+|Tasks: +
 https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/1[#1 Additional NIST PDF cover pages according to status] +
