@@ -12,7 +12,7 @@ This is where we track implementation of document layouts.
 |ISO |FDIS |  | Y | Y | N
 |ISO |PRF |  | Y | Y | N
 |ISO |PUB |  | Y | Y | N
-|ISO |Amendment/Corrigenda |https://github.com/metanorma/metanorma-iso/issues/345|N|N|N
+|ISO |Amendment/Corrigenda |https://github.com/metanorma/metanorma-iso/issues/345[source]|N|N|N
 
 6+|Tasks: +
 https://github.com/metanorma/mn-native-pdf/issues/97[#97 Implement ISO FDIS layout] +
