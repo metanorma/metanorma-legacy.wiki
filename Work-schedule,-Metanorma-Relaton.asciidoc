@@ -54,7 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma-ogc: fixes for html layout after refactoring
+. metanorma/iso-10303#16 - fix ISO 10303-104 compilation issues
 | Nermina 
 a|
 . Comparing PDF vs generated .doc files (ITU, IEC, ISO, OGC)
