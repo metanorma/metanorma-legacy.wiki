@@ -81,7 +81,8 @@ https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.prf.xml[
 |
 
 | ISO
-| Amendment/Corrigenda
+| Amendment/ 
+Corrigenda
 | https://github.com/metanorma/metanorma-iso/issues/345[source]
 | N
 | N
