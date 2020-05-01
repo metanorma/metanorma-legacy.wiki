@@ -108,23 +108,55 @@ https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF 
 
 7+|
 
-| OGC | Standard | | Y | Y | Y |
+| OGC | Standard | | Y | Y | Y | 10-100r3: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.pdf[PDF]
 
-| OGC | Community standard | | Y | Y | Y |
 
-| OGC | Engineering report | | Y | Y | Y |
+| OGC | Community standard | | Y | Y | Y | 18-053r2: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.pdf[PDF]
 
-| OGC | Policy | | Y | Y | Y |
 
-| OGC | Reference model | | Y | Y | Y |
+| OGC | Engineering report | | Y | Y | Y | 18-046: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.pdf[PDF]
 
-| OGC | Release notes | | Y | Y | Y |
 
-| OGC | Test suite | | Y | Y | Y |
 
-| OGC | User guide | | Y | Y | Y |
+| OGC | Policy | | Y | Y | Y | 05-020r27: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.pdf[PDF]
 
-| OGC | Other | | Y | Y | Y |
+
+| OGC | Reference model | | Y | Y | Y | 08-062r7: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-08-062r7.pdf[PDF]
+
+| OGC | Release notes | | Y | Y | Y | 18-016r1: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.pdf[PDF]
+
+| OGC | Test suite | | Y | Y | Y | 00-027: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-00-027.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-00-027.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-00-027.pdf[PDF]
+
+| OGC | User guide | | Y | Y | Y | 16-080: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-16-080.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-16-080.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-16-080.pdf[PDF]
+
+| OGC | Other | | Y | Y | Y | 10-091r3: +
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.html[HTML], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.doc[DOC], 
+https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 
 7+|
 
