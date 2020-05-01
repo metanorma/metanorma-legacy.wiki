@@ -171,6 +171,17 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 | UN | Plenary documents | https://github.com/metanorma/mn-samples-un/raw/master/reference-docs/ECE_TRADE_C_CEFACT_2018_6E.pdf[Source] | N | N | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_C_CEFACT_2018_6E.pdf[Native PDF] |
 
 | UN | UNECE Recommendations | https://github.com/metanorma/mn-samples-un/blob/master/reference-docs/ECE_TRADE_437E_Rec42.pdf[Source] | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_437E_Rec42.pdf[Native PDF] |
+
+| UN | Agenda | | N | N | N |
+
+| UN | Briefting Note | | N | N | N |
+
+| UN | Program of Work | | N | N | N |
+
+| UN | Meeting Report | | N | N | N |
+
+| UN | Terms of Reference | | N | N | N |
+
 7+|Tasks: +
 https://github.com/metanorma/metanorma-un/issues/59[#59 Format issues in Plenary template]
 
