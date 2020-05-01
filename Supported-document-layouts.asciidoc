@@ -136,7 +136,7 @@ https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF 
 
 | UN | UNECE Recommendations | https://github.com/metanorma/mn-samples-un/blob/master/reference-docs/ECE_TRADE_437E_Rec42.pdf[Source] | Y | Y | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_437E_Rec42.pdf[Native PDF] |
 7+|Tasks: +
-https://github.com/metanorma/metanorma-un/issues/59
+https://github.com/metanorma/metanorma-un/issues/59[#59 Format issues in Plenary template]
 
 | GB | all | | Y | Y | N |
 
