@@ -117,25 +117,20 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.html[HTML],
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.doc[DOC], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.pdf[PDF]
 
-
 | OGC | Community standard | | Y | Y | Y | 18-053r2: +
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.html[HTML], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.doc[DOC], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-053r2.pdf[PDF]
-
 
 | OGC | Engineering report | | Y | Y | Y | 18-046: +
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.html[HTML], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.doc[DOC], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-046.pdf[PDF]
 
-
-
 | OGC | Policy | | Y | Y | Y | 05-020r27: +
 https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.html[HTML], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.doc[DOC], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-05-020r27.pdf[PDF]
-
 
 | OGC | Reference model | | Y | Y | Y | 08-062r7: +
 https://metanorma.github.io/mn-native-pdf/documents/ogc-18-016r1.html[HTML], 
@@ -162,7 +157,18 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.html[HTML],
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.doc[DOC], 
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 
-7+|
+7+|Tasks: +
+https://github.com/metanorma/metanorma-ogc/issues/121[#121 Document OGC document identifier practices on metanorma.com enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/120[#120 Allow citing draft OGC documents (as references and citations) enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/104[#104 From OGC: pending update to document stages enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/103[#103 From OGC: keywords, submitting organizations and submitters only support structured data] +
+https://github.com/metanorma/metanorma-ogc/issues/102[#102 From OGC: citations to OGC documents will display editor's names enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/100[#100 OGC Address missing from HTML cover bug] +
+https://github.com/metanorma/metanorma-ogc/issues/46[#46 Apply OGC reference rendering style in references enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/41[#41 Integrate with Relaton, asciidoctor-bibilography enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/34[#34 Terms and definitions: allow authors to import a term from a glossary enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/29[#29 Update boilerplate text for `doctype` varieties enhancement] +
+https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using WorldWeatherSymbols in Metanorma enhancement]
 
 | IETF | all | | Y (via xml2rfc) | N/A | Y (via xml2rfc) |
 
