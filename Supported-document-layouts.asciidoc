@@ -35,13 +35,13 @@ https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.prf.xml[
 | ISO | Amendment/Corrigenda | https://github.com/metanorma/metanorma-iso/issues/345[source] | N | N | N |
 
 7+| Tasks: +
-https://github.com/metanorma/mn-native-pdf/issues/97[#97 Implement ISO FDIS layout] +
-https://github.com/metanorma/mn-native-pdf/issues/98[#98 Implement ISO PROOF layout] +
-https://github.com/metanorma/mn-native-pdf/issues/99[#99 Implement ISO Published layout] +
-https://github.com/metanorma/mn-native-pdf/issues/100[#100 Implement ISO DIS layout] +
-https://github.com/metanorma/mn-native-pdf/issues/101[#101 Applying the new ISO DIS layout to all CD/WD/NP/AWI] +
-https://github.com/metanorma/mn-native-pdf/issues/103[#103 ISO title page should not display "--" if there is no title-main] +
-https://github.com/metanorma/metanorma-iso/issues/345[metanorma-iso#345: ISO doctype: technical-corrigendum and amendment]
+https://github.com/metanorma/mn-native-pdf/issues/97[#97 Implement ISO FDIS layout] (closed) +
+https://github.com/metanorma/mn-native-pdf/issues/98[#98 Implement ISO PROOF layout] (closed) +
+https://github.com/metanorma/mn-native-pdf/issues/99[#99 Implement ISO Published layout] (closed) +
+https://github.com/metanorma/mn-native-pdf/issues/100[#100 Implement ISO DIS layout] (closed) +
+https://github.com/metanorma/mn-native-pdf/issues/101[#101 Applying the new ISO DIS layout to all CD/WD/NP/AWI] (closed) +
+https://github.com/metanorma/mn-native-pdf/issues/103[#103 ISO title page should not display "--" if there is no title-main] (closed) +
+https://github.com/metanorma/metanorma-iso/issues/345[metanorma-iso#345: ISO doctype: technical-corrigendum and amendment] (open)
 
 | IEC | Draft | | Y | Y | Y |
 
