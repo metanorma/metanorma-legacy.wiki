@@ -89,16 +89,19 @@ https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differen
 | NIST | retired | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/retired-draft-cover.docx[Cover page] | Y | Y | N |
 
 7+| Tasks: +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/1[#1 Additional NIST PDF cover pages according to status] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/17[#17 Remaining issues of "NIST SP 800-126 Revision 3] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/18[#18 Remaining issues of "NIST.SP.800-90B] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/19[#19 Remaining issues of "NIST 800-126r3] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/20[#20 Remaining issues of "NIST 800-90B] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/21[#21 Remaining issues of "NIST 800-53r4] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/22[#22 Remaining issues of "NIST 800-116r1] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/23[#23 Remaining issues of NIST CSWP] +
-https://gitlab.com/metanorma/mn-native-pdf-nist/-/issues/24[#24 Remaining issues of NIST CSWP]
-
+https://github.com/metanorma/mn-native-pdf-nist/issues/27[#27 Retired cover page broken?] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/26[#26 Times New Roman font issue (critical)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/25[#25 Footnote bar overlapping with sidebox] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/24[#24 Use auto-fetch references for NIST sample documents] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/23[#23 Remaining issues of NIST CSWP (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/22[#22 Remaining issues of "NIST 800-116r1" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/21[#21 Remaining issues of "NIST 800-53r4" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/20[#20 Remaining issues of "NIST 800-90B" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/19[#19 Remaining issues of "NIST 800-126r3" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/18[#18 Remaining issues of "NIST.SP.800-90B" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/17[#17 Remaining issues of "NIST SP 800-126 Revision 3" (continued from #4)] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/4[#4 Review NIST document output] +
+https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF cover pages according to status]
 
 | CalConnect | PUB | | Y | Y | Y |
 
