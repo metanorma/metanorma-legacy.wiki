@@ -69,7 +69,11 @@ https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differen
 
 | IHO | Draft | | N | N | N |
 
-7+|
+7+|Tasks: +
+https://github.com/metanorma/metanorma-iho/issues/6[#6 Implement Metanorma-IHO enhancement] +
+https://github.com/metanorma/metanorma-iho/issues/5[#5 Implement desired IHO citation format (of IHO documents and other documents) enhancement] +
+https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement] +
+https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRINCIPLES AND PROCEDURES FOR MAKING CHANGES TO IHO TECHNICAL STANDARDS AND SPECIFICATIONS enhancement]
 
 | NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page] | Y | Y | N |
 
