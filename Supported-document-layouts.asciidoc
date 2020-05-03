@@ -110,6 +110,22 @@ https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF 
 
 | CalConnect | PUB | | Y | Y | Y |
 
+| CalConnect | final-draft | | Y | Y | Y |CC/FDS 18011:2018: +
+https://metanorma.github.io/mn-samples-cc/documents/cc-18011.html[HTML], 
+https://metanorma.github.io/mn-samples-cc/documents/cc-18011.doc[DOC], 
+https://metanorma.github.io/mn-samples-cc/documents/cc-18011.pdf[PDF], 
+https://metanorma.github.io/mn-samples-cc/documents/cc-18011.xml[XML]
+
+| CalConnect | proposal | | N | N | N |
+
+| CalConnect | working-draft | | N | N | N |
+
+| CalConnect | commite-draft | | N | N | N |
+
+| CalConnect | draft-standard | | N | N | N |
+
+| CalConnect | withdrawn | | N | N | N |
+
 7+|
 
 | OGC | Standard | | Y | Y | Y | 10-100r3: +
