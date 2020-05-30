@@ -57,11 +57,11 @@ a|
 . metanorma/metanorma-standoc#116: feature/datamodel: re-implement, provide documentation, started task
 | Nermina 
 a|
+. Converting ITU STL
 . Comparing PDF vs generated .doc files (ITU, IEC, ISO, OGC)
-. Converting IHO S-63 document.
-. Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic). 
+. Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic)
 . Implementing Metanorma template repositories for supported SDOs
-. Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks.
+. Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks
 | Nick 
 a|
 . Metanorma import of YAML
