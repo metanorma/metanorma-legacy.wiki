@@ -58,6 +58,7 @@ a|
 | Nermina 
 a|
 . Converting ITU STL
+. Creating conversion guides
 . Comparing PDF vs generated .doc files (ITU, IEC, ISO, OGC)
 . Converting ITUOB documents -> Currently pending. Only Arabic version is missing due to the rendering issue (writing/reading direction = from the right to the left in Arabic)
 . Implementing Metanorma template repositories for supported SDOs
