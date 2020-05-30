@@ -113,6 +113,19 @@ link:https://github.com/metanorma/metanorma-itu/issues/61[#61 Sections numbering
 link:https://github.com/metanorma/metanorma-itu/issues/13[#13 Add pre-publication `docstages`s question] +
 link:https://github.com/metanorma/metanorma-itu/issues/5[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
 
+| IHO | Standard | https://github.com/metanorma/mn-samples-iho/blob/master/reference-docs/b-12/B_12_Ed2.0.3_2020.pdf[Source] | Y | Y | N |
+https://metanorma.github.io/mn-samples-iho/documents/b12.html[HTML], 
+https://metanorma.github.io/mn-samples-iho/documents/b12.doc[DOC], 
+https://metanorma.github.io/mn-samples-iho/documents/b12.xml[XML]
+
+| IHO | Specification | https://iho.int/uploads/user/pubs/standards/s-5/S-5_S-8-Guidelines-Ed_2.1.0.pdf[Source] | Y | Y | N |
+https://metanorma.github.io/mn-samples-iho/documents/s5-guidelines.html[HTML], 
+https://metanorma.github.io/mn-samples-iho/documents/s5-guidelines.doc[DOC], 
+https://metanorma.github.io/mn-samples-iho/documents/s5-guidelines.xml[XML]
+
+| IHO | Resolution | | N | N | N |
+
+| IHO | Regulation | | N | N | N |
 
 | IHO | Draft | | N | N | N |
 
