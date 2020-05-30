@@ -4,11 +4,23 @@ This is where we track implementation of document layouts.
 |===
 | Document flavor | Document stage/layout | Source layout | HTML | DOC | Native PDF | Samples
 
-| ISO | NP | | Y | Y | N |
+| ISO | NP | | Y | Y | N | ISO/PWI 17301-1: +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.np.html[HTML] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.np.doc[DOC] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.np.pdf[PDF] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.np.xml[XML]
 
-| ISO | AWI | | Y | Y | N |
+| ISO | AWI | | Y | Y | N | ISO/NWIP 17301-1: +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.awi.html[HTML], 
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.awi.doc[DOC], 
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.awi.pdf[PDF], 
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.awi.xml[XML]
 
-| ISO | WD | | Y | Y | N |
+| ISO | WD | | Y | Y | N | ISO/WD 17301-1: +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.wd.html[HTML] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.wd.doc[DOC] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.wd.pdf[PDF] +
+https://metanorma.github.io/mn-samples-iso/documents/international-standard/rice-en.wd.xml[XML]
 
 | ISO | CD | | Y | Y | N | ISO/CD 17301-1: +
 https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.cd.html[HTML],
@@ -30,7 +42,11 @@ https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.prf.html
 https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.prf.doc[DOC],
 https://metanorma.github.io/mn-samples-iso/documents/iso-rice-en.covers.prf.xml[XML]
 
-| ISO | PUB | | Y | Y | N |
+| ISO | PUB | | Y | Y | N | ISO 17301-1:2017: +
+https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.html[HTML], 
+https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.doc[DOC], 
+https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.pdf[PDF], 
+https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.xml[XML]
 
 | ISO | Amendment/Corrigenda | https://github.com/metanorma/metanorma-iso/issues/345[source] | N | N | N |
 
