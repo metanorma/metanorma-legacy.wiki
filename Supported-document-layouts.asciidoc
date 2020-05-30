@@ -263,7 +263,7 @@ link:https://github.com/metanorma/metanorma-ietf/issues/5[#5 Reenable draft-iab-
 | UN | Terms of Reference | | N | N | N |
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-un/issues/61[#61 Format discrepancies in Recommendation template respect to original source enhancement] +
+link:https://github.com/metanorma/metanorma-un/issues/61[\#61 Format discrepancies in Recommendation template respect to original source enhancement] +
 link:https://github.com/metanorma/metanorma-un/issues/54[#54 Footnotes don't work in the main title bug] +
 link:https://github.com/metanorma/metanorma-un/issues/50[#50 Provide proper UN location bug] +
 link:https://github.com/metanorma/metanorma-un/issues/45[#45 Broken replacement in `#{tc}` bug] +
