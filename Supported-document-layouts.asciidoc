@@ -151,23 +151,23 @@ https://github.com/metanorma/metanorma-iho/issues/5[#5 Implement desired IHO cit
 https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement] +
 https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRINCIPLES AND PROCEDURES FOR MAKING CHANGES TO IHO TECHNICAL STANDARDS AND SPECIFICATIONS enhancement]
 
-| NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | draft-prelim | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/preliminary-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | draft-prelim | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/preliminary-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | draft-public | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/public-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | draft-public | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/public-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | draft-wip | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/wip-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | draft-wip | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/wip-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | withdrawal-pending | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawal-pending-cover.docx[Cover page] | Y | Y | N |
+| NIST | withdrawal-pending | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawal-pending-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | withdrawn-draft | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | withdrawn-draft | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
 | NIST | withdrawn-final | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-final-cover.docx[Cover page] | Y | Y | N |
 
-| NIST | PUB | | Y | Y | https://metanorma.gitlab.io/mn-native-pdf-nist/documents/NIST.SP.800-53r4.pdf[Native PDF] |
+| NIST | PUB | | Y | Y | https://metanorma.gitlab.io/mn-native-pdf-nist/documents/NIST.SP.800-53r4.pdf[Native PDF] | Not Found
 
-| NIST | retired | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/retired-draft-cover.docx[Cover page] | Y | Y | N |
+| NIST | retired | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/retired-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
 7+| Tasks: +
 https://github.com/metanorma/mn-native-pdf-nist/issues/27[#27 Retired cover page broken?] +
