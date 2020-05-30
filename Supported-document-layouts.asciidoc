@@ -77,9 +77,17 @@ link:https://github.com/metanorma/metanorma-iec/issues/34[#34 IEV layout table o
 
 | ITU | REC Draft | | Y | Y | Y |
 
-| ITU | REC In-force | | N | N | N |
+| ITU | REC In-force | | Y | Y | Y |
+https://metanorma.github.io/mn-samples-itu/documents/G.191.html[HTML], 
+https://metanorma.github.io/mn-samples-itu/documents/G.191.doc[DOC], 
+https://metanorma.github.io/mn-samples-itu/documents/G.191.pdf[PDF], 
+https://metanorma.github.io/mn-samples-itu/documents/G.191.xml[XML]
 
-| ITU | REC In-force-prepublished | | N | N | N |
+| ITU | REC In-force-prepublished | | Y | Y | Y |
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-J.1108-201901-P.MSW-E.html[HTML], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-J.1108-201901-P.MSW-E.doc[DOC], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-J.1108-201901-P.MSW-E.pdf[PDF], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-J.1108-201901-P.MSW-E.xml[XML]
 
 | ITU | REC Withdrawn | | N | N | N |
 
@@ -87,7 +95,11 @@ link:https://github.com/metanorma/metanorma-iec/issues/34[#34 IEV layout table o
 
 | ITU | REC PUB | | Y | Y | Y |
 
-| ITU | Resolution | | N | N | Y |
+| ITU | Resolution | | Y | Y | Y |
+https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.html[HTML], 
+https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.doc[DOC], 
+https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.pdf[PDF], 
+https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.xml[XML]
 
 7+| Tasks: +
 https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document review (continued from #60)] +
