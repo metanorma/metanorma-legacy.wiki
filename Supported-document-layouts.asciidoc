@@ -91,7 +91,27 @@ link:[#34 IEV layout table of contents include all sections enhancement]
 
 7+| Tasks: +
 https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document review (continued from #60)] +
-https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations]
+https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
+link:[#208 Word: referencing subclauses bug] +
+link:[#201 ITU D.19 recommendation style question] +
+link:[#195 Word: Numbering figures in example blocks bug] +
+link:[#193 Word: differences in generated vs. original document for :doctype: recommendation-annex] +
+link:[#191 Word: Managing long tables] +
+link:[#190 Word: Generating a colon before/after the [.source]] +
+link:[#187 Word: Numbering notes in tables vs. in sections] +
+link:[#148 Add ITU document type: service-publication enhancement] +
+link:[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
+link:[#146 Add ITU document type: technical-report enhancement] +
+link:[#145 Add ITU document type: technical-paper enhancement] +
+link:[#144 Add ITU document type: implementers-guide enhancement] +
+link:[#143 Add ITU document type: Supplement enhancement] +
+link:[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations enhancement] +
+link:[#123 From ITU: potential ePub output enhancement] +
+link:[#106 Inconsistency in table headings in Y.3507 question] +
+link:[#88 Add ITU document type: "Resolution" enhancement] +
+link:[#61 Sections numbering format] +
+link:[#13 Add pre-publication `docstages`s question] +
+link:[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
 
 
 | IHO | Draft | | N | N | N |
