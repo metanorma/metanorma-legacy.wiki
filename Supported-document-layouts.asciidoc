@@ -58,22 +58,22 @@ link:https://github.com/metanorma/metanorma-iso/issues/123[#123 Annotation rende
 https://metanorma.github.io/mn-native-pdf/documents/iec-rice.html[HTML], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.doc[DOC], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.pdf[PDF]
 
 7+|Tasks: +
-link:[#62 Discrepancies between PDF and DOC outputs enhancement] +
-link:[#61 Missing white space between inline header and content bug] +
-link:[#60 Rendering of Appendix and of callouts in PDF] +
-link:[#57 Large horizontal spacing in NOTE block enhancement] +
-link:[#54 Additional text added to a footnote paragraph in XML bug] +
-link:[#49 IEC document cover pages enhancement] +
-link:[#48 Introduce data for circulation cover page enhancement] +
-link:[#47 Introduce 'CEN processing' indication enhancement] +
-link:[#46 Introduce 'Horizontal Standard' indication enhancement] +
-link:[#45 Introduce 'category of standard' property enhancement] +
-link:[#44 Introduce 'About ...' and URLs information enhancement] +
-link:[#43 Introduce ISBN property enhancement] +
-link:[#42 Introduce 'price code' property enhancement] +
-link:[#41 IEC XML example with two languages document question] +
-link:[#40 Introduce document attribute for 'colour inside' indication enhancement] +
-link:[#34 IEV layout table of contents include all sections enhancement]
+link:https://github.com/metanorma/metanorma-iec/issues/62[#62 Discrepancies between PDF and DOC outputs enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/61[#61 Missing white space between inline header and content bug] +
+link:https://github.com/metanorma/metanorma-iec/issues/60[#60 Rendering of Appendix and of callouts in PDF] +
+link:https://github.com/metanorma/metanorma-iec/issues/57[#57 Large horizontal spacing in NOTE block enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/54[#54 Additional text added to a footnote paragraph in XML bug] +
+link:https://github.com/metanorma/metanorma-iec/issues/49[#49 IEC document cover pages enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/48[#48 Introduce data for circulation cover page enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/47[#47 Introduce 'CEN processing' indication enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/46[#46 Introduce 'Horizontal Standard' indication enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/45[#45 Introduce 'category of standard' property enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/44[#44 Introduce 'About ...' and URLs information enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/43[#43 Introduce ISBN property enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/42[#42 Introduce 'price code' property enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/41[#41 IEC XML example with two languages document question] +
+link:https://github.com/metanorma/metanorma-iec/issues/40[#40 Introduce document attribute for 'colour inside' indication enhancement] +
+link:https://github.com/metanorma/metanorma-iec/issues/34[#34 IEV layout table of contents include all sections enhancement]
 
 | ITU | REC Draft | | Y | Y | Y |
 
@@ -92,26 +92,26 @@ link:[#34 IEV layout table of contents include all sections enhancement]
 7+| Tasks: +
 https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document review (continued from #60)] +
 https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
-link:[#208 Word: referencing subclauses bug] +
-link:[#201 ITU D.19 recommendation style question] +
-link:[#195 Word: Numbering figures in example blocks bug] +
-link:[#193 Word: differences in generated vs. original document for :doctype: recommendation-annex] +
-link:[#191 Word: Managing long tables] +
-link:[#190 Word: Generating a colon before/after the [.source]] +
-link:[#187 Word: Numbering notes in tables vs. in sections] +
-link:[#148 Add ITU document type: service-publication enhancement] +
-link:[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
-link:[#146 Add ITU document type: technical-report enhancement] +
-link:[#145 Add ITU document type: technical-paper enhancement] +
-link:[#144 Add ITU document type: implementers-guide enhancement] +
-link:[#143 Add ITU document type: Supplement enhancement] +
-link:[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations enhancement] +
-link:[#123 From ITU: potential ePub output enhancement] +
-link:[#106 Inconsistency in table headings in Y.3507 question] +
-link:[#88 Add ITU document type: "Resolution" enhancement] +
-link:[#61 Sections numbering format] +
-link:[#13 Add pre-publication `docstages`s question] +
-link:[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
+link:https://github.com/metanorma/metanorma-itu/issues/208[#208 Word: referencing subclauses bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/201[#201 ITU D.19 recommendation style question] +
+link:https://github.com/metanorma/metanorma-itu/issues/195[#195 Word: Numbering figures in example blocks bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/193[#193 Word: differences in generated vs. original document for :doctype: recommendation-annex] +
+link:https://github.com/metanorma/metanorma-itu/issues/191[#191 Word: Managing long tables] +
+link:https://github.com/metanorma/metanorma-itu/issues/190[#190 Word: Generating a colon before/after the [.source]] +
+link:https://github.com/metanorma/metanorma-itu/issues/187[#187 Word: Numbering notes in tables vs. in sections] +
+link:https://github.com/metanorma/metanorma-itu/issues/148[#148 Add ITU document type: service-publication enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/147[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/146[#146 Add ITU document type: technical-report enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/145[#145 Add ITU document type: technical-paper enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/144[#144 Add ITU document type: implementers-guide enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/143[#143 Add ITU document type: Supplement enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/133[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/123[#123 From ITU: potential ePub output enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/106[#106 Inconsistency in table headings in Y.3507 question] +
+link:https://github.com/metanorma/metanorma-itu/issues/88[#88 Add ITU document type: "Resolution" enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/61[#61 Sections numbering format] +
+link:https://github.com/metanorma/metanorma-itu/issues/13[#13 Add pre-publication `docstages`s question] +
+link:https://github.com/metanorma/metanorma-itu/issues/5[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
 
 
 | IHO | Draft | | N | N | N |
