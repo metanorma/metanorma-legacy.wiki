@@ -75,7 +75,7 @@ link:https://github.com/metanorma/metanorma-iec/issues/41[#41 IEC XML example wi
 link:https://github.com/metanorma/metanorma-iec/issues/40[#40 Introduce document attribute for 'colour inside' indication enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/34[#34 IEV layout table of contents include all sections enhancement]
 
-| ITU | REC Draft | | Y | Y | Y |
+| ITU | REC Draft | | Y | Y | Y | Not Found
 
 | ITU | REC In-force | | Y | Y | Y |
 https://metanorma.github.io/mn-samples-itu/documents/G.191.html[HTML], 
@@ -163,7 +163,7 @@ https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRI
 
 | NIST | withdrawn-draft | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
-| NIST | withdrawn-final | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-final-cover.docx[Cover page] | Y | Y | N |
+| NIST | withdrawn-final | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/withdrawn-final-cover.docx[Cover page] | Y | Y | N | Not Found
 
 | NIST | PUB | | Y | Y | https://metanorma.gitlab.io/mn-native-pdf-nist/documents/NIST.SP.800-53r4.pdf[Native PDF] | Not Found
 
@@ -322,7 +322,7 @@ link:https://github.com/metanorma/metanorma-un/issues/45[#45 Broken replacement 
 link:https://github.com/metanorma/metanorma-un/issues/33[#33 Implement Source notes bug] +
 link:https://github.com/metanorma/metanorma-un/issues/9[#9 Ensuring correct "official" styling enhancement]
 
-| GB | all | | Y | Y | N |
+| GB | all | | Y | Y | N | https://metanorma.github.io/mn-samples-gb/[Docs Available]
 
 7+|Tasks: +
 link:https://github.com/metanorma/metanorma-gb/issues/128[#128 Introduce document title field into XML enhancement] +
