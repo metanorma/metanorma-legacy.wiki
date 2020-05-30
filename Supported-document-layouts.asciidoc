@@ -57,7 +57,23 @@ link:https://github.com/metanorma/metanorma-iso/issues/123[#123 Annotation rende
 | IEC | Draft | | Y | Y | Y | IEC/CD 17301-1 ED 2: +
 https://metanorma.github.io/mn-native-pdf/documents/iec-rice.html[HTML], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.doc[DOC], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.pdf[PDF]
 
-7+|
+7+|Tasks: +
+link:[#62 Discrepancies between PDF and DOC outputs enhancement] +
+link:[#61 Missing white space between inline header and content bug] +
+link:[#60 Rendering of Appendix and of callouts in PDF] +
+link:[#57 Large horizontal spacing in NOTE block enhancement] +
+link:[#54 Additional text added to a footnote paragraph in XML bug] +
+link:[#49 IEC document cover pages enhancement] +
+link:[#48 Introduce data for circulation cover page enhancement] +
+link:[#47 Introduce 'CEN processing' indication enhancement] +
+link:[#46 Introduce 'Horizontal Standard' indication enhancement] +
+link:[#45 Introduce 'category of standard' property enhancement] +
+link:[#44 Introduce 'About ...' and URLs information enhancement] +
+link:[#43 Introduce ISBN property enhancement] +
+link:[#42 Introduce 'price code' property enhancement] +
+link:[#41 IEC XML example with two languages document question] +
+link:[#40 Introduce document attribute for 'colour inside' indication enhancement] +
+link:[#34 IEV layout table of contents include all sections enhancement]
 
 | ITU | REC Draft | | Y | Y | Y |
 
