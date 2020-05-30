@@ -94,6 +94,10 @@ https://metanorma.github.io/mn-samples-itu/documents/T-REC-J.1108-201901-P.MSW-E
 | ITU | REC Superseded | | N | N | N |
 
 | ITU | REC PUB | | Y | Y | Y |
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-A.8-200810-I!!MSW-E.html[HTML], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-A.8-200810-I!!MSW-E.doc[DOC], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-A.8-200810-I!!MSW-E.pdf[PDF], 
+https://metanorma.github.io/mn-samples-itu/documents/T-REC-A.8-200810-I!!MSW-E.xml[XML]
 
 | ITU | Resolution | | Y | Y | Y |
 https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.html[HTML], 
