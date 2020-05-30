@@ -184,7 +184,7 @@ https://github.com/metanorma/mn-native-pdf-nist/issues/17[#17 Remaining issues o
 https://github.com/metanorma/mn-native-pdf-nist/issues/4[#4 Review NIST document output] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF cover pages according to status]
 
-| CalConnect | PUB | | Y | Y | Y |
+| CalConnect | PUB | | Y | Y | Y | Not Found
 
 | CalConnect | final-draft | | Y | Y | Y |CC/FDS 18011:2018: +
 https://metanorma.github.io/mn-samples-cc/documents/cc-18011.html[HTML], 
@@ -266,7 +266,7 @@ https://github.com/metanorma/metanorma-ogc/issues/34[#34 Terms and definitions: 
 https://github.com/metanorma/metanorma-ogc/issues/29[#29 Update boilerplate text for `doctype` varieties enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using WorldWeatherSymbols in Metanorma enhancement]
 
-| IETF | all | | Y (via xml2rfc) | N/A | Y (via xml2rfc) |
+| IETF | all | | Y (via xml2rfc) | N/A | Y (via xml2rfc) | Not Found
 
 7+|Tasks: +
 link:https://github.com/metanorma/metanorma-ietf/issues/70[#70 Feature request: allow using local bibliographic items enhancement] +
