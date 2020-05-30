@@ -173,7 +173,8 @@ https://metanorma.github.io/mn-samples-cc/documents/cc-18011.xml[XML]
 
 | CalConnect | withdrawn | | N | N | N |
 
-7+|
+7+|Tasks: +
+link:https://github.com/metanorma/metanorma-model-csd/issues/7[#7 Prettify document authorship and roles]
 
 | OGC | Standard | | Y | Y | Y | 10-100r3: +
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-100r3.html[HTML], 
@@ -221,6 +222,9 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.doc[DOC],
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 
 7+|Tasks: +
+link:https://github.com/metanorma/metanorma-ogc/issues/147[#147 OGC support of authors and URLs in references enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/146[#146 Review and confirm OGC branding/font design on print/online enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/139[#139 Verify Metanorma-OGC behavior with OGC Policy Directives enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/121[#121 Document OGC document identifier practices on metanorma.com enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/120[#120 Allow citing draft OGC documents (as references and citations) enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/104[#104 From OGC: pending update to document stages enhancement] +
@@ -235,7 +239,14 @@ https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using Wo
 
 | IETF | all | | Y (via xml2rfc) | N/A | Y (via xml2rfc) |
 
-7+|
+7+|Tasks: +
+link:https://github.com/metanorma/metanorma-ietf/issues/70[#70 Feature request: allow using local bibliographic items enhancement] +
+link:https://github.com/metanorma/metanorma-ietf/issues/66[#66 rfc-* Repositories, Error: Invalid document before running preptool.] +
+link:https://github.com/metanorma/metanorma-ietf/issues/56[#56 Generate single rfc.xml suffix under metanorma] +
+link:https://github.com/metanorma/metanorma-ietf/issues/26[#26 More space between table rows] +
+link:https://github.com/metanorma/metanorma-ietf/issues/16[#16 Tool to convert RFC XML v2 to Metanorma Asciidoc enhancement] +
+link:https://github.com/metanorma/metanorma-ietf/issues/6[#6 Considering using `rfc2629.xslt` for testing v2/v3 equivalence] +
+link:https://github.com/metanorma/metanorma-ietf/issues/5[#5 Reenable draft-iab-html-rfc-bis external refs]
 
 | UN | Plenary documents | https://github.com/metanorma/mn-samples-un/raw/master/reference-docs/ECE_TRADE_C_CEFACT_2018_6E.pdf[Source] | N | N | https://github.com/metanorma/mn-native-pdf/raw/gh-pages/documents/un-ECE_TRADE_C_CEFACT_2018_6E.pdf[Native PDF] |
 
@@ -252,10 +263,20 @@ https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using Wo
 | UN | Terms of Reference | | N | N | N |
 
 7+|Tasks: +
-https://github.com/metanorma/metanorma-un/issues/59[#59 Format issues in Plenary template]
+link:https://github.com/metanorma/metanorma-un/issues/61[#61 Format discrepancies in Recommendation template respect to original source enhancement] +
+link:https://github.com/metanorma/metanorma-un/issues/54[#54 Footnotes don't work in the main title bug] +
+link:https://github.com/metanorma/metanorma-un/issues/50[#50 Provide proper UN location bug] +
+link:https://github.com/metanorma/metanorma-un/issues/45[#45 Broken replacement in `#{tc}` bug] +
+link:https://github.com/metanorma/metanorma-un/issues/33[#33 Implement Source notes bug] +
+link:https://github.com/metanorma/metanorma-un/issues/9[#9 Ensuring correct "official" styling enhancement]
 
 | GB | all | | Y | Y | N |
 
-7+|
+7+|Tasks: +
+link:https://github.com/metanorma/metanorma-gb/issues/128[#128 Introduce document title field into XML enhancement] +
+link:https://github.com/metanorma/metanorma-gb/issues/83[#83 Colophon enhancement] +
+link:https://github.com/metanorma/metanorma-gb/issues/73[#73 Deal with translated bibliographic titles enhancement] +
+link:https://github.com/metanorma/metanorma-gb/issues/55[#55 Tag cover page elements with language code bug] +
+link:https://github.com/metanorma/metanorma-gb/issues/20[#20 Native `zh` commands for AsciiDoc enhancement]
 
 |===
