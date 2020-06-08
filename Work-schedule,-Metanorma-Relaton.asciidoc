@@ -65,9 +65,10 @@ a|
 . Cross-linking on metanorma.com -> First pass is finished, currently waiting for other related tasks
 | Nick 
 a|
-. Metanorma import of YAML
-. Facilitating PDF generation
-. ISO styling
+. Metanorma Collections
+. Metanorma Presentation XML
+. ISO amendment rendering
+. Other flavours rendering
 . https://github.com/orgs/metanorma/projects/1
 | Paolo
 a| 
