@@ -51,5 +51,5 @@ Documents may be included in the collection object, or they may be referenced ex
 
 The manifest is a recursive arrangement of document references. Each document reference is either to an external file (with relative path; we would encourage a flat folder structure, for each of processing), or else to an internal doc-container identified by ID. (We wrap metanorma documents in doc-container so we don't have to add ID anchors to metanorma roots.) There may be collection-specific attributes of documents that are not meant to be present in the standalone document; they should go inside docref.
 
-Cross-references to other documents in the same collection will use the syntax `* \[\[\[myanchor,repo:(myrepo/mydoc)]]]`, as proposed in https://github.com/metanorma/metanorma/issues/57; _myrepo_ shall be the special value "current-metanorma-collection", and _mydoc_ shall be the value of docref/identifier corresponding to the target document.
+Cross-references to other documents in the same collection will use the syntax `* \[[[myanchor,repo:(myrepo/mydoc)]]]`, as proposed in https://github.com/metanorma/metanorma/issues/57; _myrepo_ shall be the special value "current-metanorma-collection", and _mydoc_ shall be the value of docref/identifier corresponding to the target document.
 
