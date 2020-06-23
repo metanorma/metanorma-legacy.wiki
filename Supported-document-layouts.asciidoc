@@ -268,7 +268,6 @@ https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using Wo
 7+|Tasks: +
 link:https://github.com/metanorma/metanorma-ietf/issues/70[#70 Feature request: allow using local bibliographic items enhancement] +
 link:https://github.com/metanorma/metanorma-ietf/issues/66[#66 rfc-* Repositories, Error: Invalid document before running preptool.] +
-link:https://github.com/metanorma/metanorma-ietf/issues/56[#56 Generate single rfc.xml suffix under metanorma] +
 link:https://github.com/metanorma/metanorma-ietf/issues/26[#26 More space between table rows] +
 link:https://github.com/metanorma/metanorma-ietf/issues/16[#16 Tool to convert RFC XML v2 to Metanorma Asciidoc enhancement] +
 link:https://github.com/metanorma/metanorma-ietf/issues/6[#6 Considering using `rfc2629.xslt` for testing v2/v3 equivalence] +
