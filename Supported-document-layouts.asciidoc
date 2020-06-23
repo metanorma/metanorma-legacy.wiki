@@ -174,7 +174,6 @@ https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRI
 https://github.com/metanorma/mn-native-pdf-nist/issues/27[#27 Retired cover page broken?] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/26[#26 Times New Roman font issue (critical)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/25[#25 Footnote bar overlapping with sidebox] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/24[#24 Use auto-fetch references for NIST sample documents] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/23[#23 Remaining issues of NIST CSWP (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/22[#22 Remaining issues of "NIST 800-116r1" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/21[#21 Remaining issues of "NIST 800-53r4" (continued from #4)] +
