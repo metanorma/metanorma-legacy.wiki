@@ -69,10 +69,6 @@ link:https://github.com/metanorma/metanorma-iso/issues/123[#123 Annotation rende
 https://metanorma.github.io/mn-native-pdf/documents/iec-rice.html[HTML], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.doc[DOC], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.pdf[PDF]
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-iec/issues/62[#62 Discrepancies between PDF and DOC outputs enhancement] +
-link:https://github.com/metanorma/metanorma-iec/issues/61[#61 Missing white space between inline header and content bug] +
-link:https://github.com/metanorma/metanorma-iec/issues/60[#60 Rendering of Appendix and of callouts in PDF] +
-link:https://github.com/metanorma/metanorma-iec/issues/57[#57 Large horizontal spacing in NOTE block enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/54[#54 Additional text added to a footnote paragraph in XML bug] +
 link:https://github.com/metanorma/metanorma-iec/issues/49[#49 IEC document cover pages enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/48[#48 Introduce data for circulation cover page enhancement] +
