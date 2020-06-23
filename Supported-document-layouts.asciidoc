@@ -51,17 +51,12 @@ https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.xm
 | ISO | Amendment/Corrigenda | https://github.com/metanorma/metanorma-iso/issues/345[source] | N | N | N |
 
 7+| Tasks: +
-link:https://github.com/metanorma/metanorma-iso/issues/381[#381 Placing Admonition at the beginning of the main content enhancement] +
-link:https://github.com/metanorma/metanorma-iso/issues/378[#378 Issues with pseudocode bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/377[#377 Add Keywords/Descriptors to Metanorma-ISO enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/357[#357 Bug when filling in errata table bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/344[#344 Clarification of iteration number inside DocID and Doc stage name in new ISO DP Part 1 enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/327[#327 Questions on values in ISO when document header is parsed as Hash enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/321[#321 Broken part title in bibliography with "ISO/IEC 8824-1" bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/318[#318 Visual differentiation of term references (ISO 704:2009)? question] +
 link:https://github.com/metanorma/metanorma-iso/issues/309[#309 Non-English language support in ISO is incomplete] +
 link:https://github.com/metanorma/metanorma-iso/issues/300[#300 Non-English language issues with generated MN XML Table of Contents bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/296[#296 Elimination of post-editing Word: Keep-together enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/295[#295 Elimination of post-editing Word: Requirement class "Table" headings. bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/294[#294 Elimination of post-editing Word: Formula and paragraph layout in "Notes to entry" bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/264[#264 Word: manual editing needed enhancement] +
