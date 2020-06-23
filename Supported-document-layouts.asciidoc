@@ -314,8 +314,6 @@ https://metanorma.github.io/mn-samples-un/documents/ECE_TRADE_C_CEFACT_2019_22_R
 link:https://github.com/metanorma/metanorma-un/issues/61[\#61 Format discrepancies in Recommendation template respect to original source enhancement] +
 link:https://github.com/metanorma/metanorma-un/issues/54[#54 Footnotes don't work in the main title bug] +
 link:https://github.com/metanorma/metanorma-un/issues/50[#50 Provide proper UN location bug] +
-link:https://github.com/metanorma/metanorma-un/issues/45[#45 Broken replacement in `#{tc}` bug] +
-link:https://github.com/metanorma/metanorma-un/issues/33[#33 Implement Source notes bug] +
 link:https://github.com/metanorma/metanorma-un/issues/9[#9 Ensuring correct "official" styling enhancement]
 
 | GB | all | | Y | Y | N | https://metanorma.github.io/mn-samples-gb/[Docs Available]
