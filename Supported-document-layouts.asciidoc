@@ -113,15 +113,11 @@ https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.pdf[PD
 https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.xml[XML]
 
 7+| Tasks: +
-https://github.com/metanorma/mn-native-pdf/issues/96[#96 ITU G.650 document review (continued from #60)] +
 https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
-link:https://github.com/metanorma/metanorma-itu/issues/208[#208 Word: referencing subclauses bug] +
 link:https://github.com/metanorma/metanorma-itu/issues/201[#201 ITU D.19 recommendation style question] +
-link:https://github.com/metanorma/metanorma-itu/issues/195[#195 Word: Numbering figures in example blocks bug] +
 link:https://github.com/metanorma/metanorma-itu/issues/193[#193 Word: differences in generated vs. original document for :doctype: recommendation-annex] +
 link:https://github.com/metanorma/metanorma-itu/issues/191[#191 Word: Managing long tables] +
 link:https://github.com/metanorma/metanorma-itu/issues/190[#190 Word: Generating a colon before/after the [.source]] +
-link:https://github.com/metanorma/metanorma-itu/issues/187[#187 Word: Numbering notes in tables vs. in sections] +
 link:https://github.com/metanorma/metanorma-itu/issues/148[#148 Add ITU document type: service-publication enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/147[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/146[#146 Add ITU document type: technical-report enhancement] +
@@ -132,7 +128,6 @@ link:https://github.com/metanorma/metanorma-itu/issues/133[#133 Differences in I
 link:https://github.com/metanorma/metanorma-itu/issues/123[#123 From ITU: potential ePub output enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/106[#106 Inconsistency in table headings in Y.3507 question] +
 link:https://github.com/metanorma/metanorma-itu/issues/88[#88 Add ITU document type: "Resolution" enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/61[#61 Sections numbering format] +
 link:https://github.com/metanorma/metanorma-itu/issues/13[#13 Add pre-publication `docstages`s question] +
 link:https://github.com/metanorma/metanorma-itu/issues/5[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
 
