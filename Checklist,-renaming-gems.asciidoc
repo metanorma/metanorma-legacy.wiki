@@ -13,7 +13,7 @@ Renaming Metanorma & Relaton gems is disruptive to the entire metanorma stack, a
 ** Update spec directory names (lib/asciidoctor/SPECNAME, lib/isodoc/SPECNAME, lib/metanorma/SPECNAME, etc)
 ** Update references to directories within gem. For configured gems, this includes the gem YAML file.
 ** Update references to gem in gems dependant on it
-** Update references to gem in metanorma-cli gemspec
+** Update references to gem in metanorma-cli gemspec, including any mapping of root tags or flavours to the new name
 ** Update references to gem in metanorma.com or relaton.com
 ** Update references to gem in metanorma-release readme 
 ** Update associated `metanorma-model-*` repository
