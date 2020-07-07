@@ -54,7 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma/metanorma-standoc#116: feature/datamodel: re-implement, provide documentation, started task
+. metanorma/metanorma#109 remove sassc from gem runtime dependency, check that liquid templates is working fine after css transform
 | Nermina 
 a|
 . Converting ITU STL
