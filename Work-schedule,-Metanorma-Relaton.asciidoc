@@ -55,6 +55,7 @@ a|
 | Mikl
 a|
 . metanorma/metanorma#109 remove sassc from gem runtime dependency, check that liquid templates is working fine after css transform
+. lutaml/lutaml-uml#3 move datamodel yaml diagram render into lutaml-uml gem.
 | Nermina 
 a|
 . Converting ITU STL
