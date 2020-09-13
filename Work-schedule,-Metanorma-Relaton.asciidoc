@@ -54,10 +54,10 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma/metanorma-standoc#322 implement json2text block
 . lutaml-uml further implement syntax blocks
-. lutaml/lutaml-uml#38
-. metanorma/resolution-model#3 implement diagrams using LutaML syntax
+. metanorma/stepmod-utils#28 Move reverse_adoc express features(scripts) to metanorma/stepmod-utils repo
+. lutaml/lutaml-uml#38 lutaml-uml add graphviz gem
+. lutaml/lutaml-uml#43 add github actions to the lutaml-uml repo
 | Nermina 
 a|
 . Converting ITU STL
