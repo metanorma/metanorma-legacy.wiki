@@ -53,3 +53,4 @@ The manifest is a recursive arrangement of document references. Each document re
 
 Cross-references to other documents in the same collection will use the syntax `* [``[``[myanchor,repo:(myrepo/mydoc)]]]`, as proposed in https://github.com/metanorma/metanorma/issues/57; _myrepo_ shall be the special value "current-metanorma-collection", and _mydoc_ shall be the value of docref/identifier corresponding to the target document.
 
+docid is currently mandatory in the manifest: it's how we identify the document type for the collection.
