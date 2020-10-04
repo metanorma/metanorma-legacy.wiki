@@ -54,7 +54,9 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. lutaml-uml further implement syntax blocks
+. lutaml/lutaml-uml#11 - implement comments support
+. lutaml/lutaml-uml#12 - nested packages support
+. metanorma/resolution-model#3 implement diagrams in the repo with lutaml-uml
 . metanorma/mn-plugin-datastruct#2 Support JSON structure parsing, add jsonpath support json2text macro
 | Nermina 
 a|
