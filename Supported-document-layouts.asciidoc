@@ -51,26 +51,21 @@ https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.xm
 | ISO | Amendment/Corrigenda | https://github.com/metanorma/metanorma-iso/issues/345[source] | N | N | N |
 
 7+| Tasks: +
-link:https://github.com/metanorma/metanorma-iso/issues/357[#357 Bug when filling in errata table bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/327[#327 Questions on values in ISO when document header is parsed as Hash enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/321[#321 Broken part title in bibliography with "ISO/IEC 8824-1" bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/318[#318 Visual differentiation of term references (ISO 704:2009)? question] +
 link:https://github.com/metanorma/metanorma-iso/issues/309[#309 Non-English language support in ISO is incomplete] +
 link:https://github.com/metanorma/metanorma-iso/issues/300[#300 Non-English language issues with generated MN XML Table of Contents bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/295[#295 Elimination of post-editing Word: Requirement class "Table" headings. bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/294[#294 Elimination of post-editing Word: Formula and paragraph layout in "Notes to entry" bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/264[#264 Word: manual editing needed enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/196[#196 Applying the BasicDoc Change model for individual changes enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/190[#190 Table of contents: going to a section outside the current ToC view should cause ToC scroll to follow bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/180[#180 Method to cite multiple clauses enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/123[#123 Annotation rendering in HTML help wanted]
 
 | IEC | Draft | | Y | Y | Y | IEC/CD 17301-1 ED 2: +
 https://metanorma.github.io/mn-native-pdf/documents/iec-rice.html[HTML], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.doc[DOC], https://metanorma.github.io/mn-native-pdf/documents/iec-rice.pdf[PDF]
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-iec/issues/54[#54 Additional text added to a footnote paragraph in XML bug] +
-link:https://github.com/metanorma/metanorma-iec/issues/49[#49 IEC document cover pages enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/48[#48 Introduce data for circulation cover page enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/47[#47 Introduce 'CEN processing' indication enhancement] +
 link:https://github.com/metanorma/metanorma-iec/issues/46[#46 Introduce 'Horizontal Standard' indication enhancement] +
@@ -113,14 +108,11 @@ https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.pdf[PD
 https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.xml[XML]
 
 7+| Tasks: +
-https://github.com/metanorma/metanorma-itu/issues/133[metanorma-itu#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
+https://github.com/metanorma/metanorma-itu/issues/133[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
 link:https://github.com/metanorma/metanorma-itu/issues/201[#201 ITU D.19 recommendation style question] +
-link:https://github.com/metanorma/metanorma-itu/issues/193[#193 Word: differences in generated vs. original document for :doctype: recommendation-annex] +
-link:https://github.com/metanorma/metanorma-itu/issues/191[#191 Word: Managing long tables] +
 link:https://github.com/metanorma/metanorma-itu/issues/190[#190 Word: Generating a colon before/after the [.source]] +
 link:https://github.com/metanorma/metanorma-itu/issues/148[#148 Add ITU document type: service-publication enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/147[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/146[#146 Add ITU document type: technical-report enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/145[#145 Add ITU document type: technical-paper enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/144[#144 Add ITU document type: implementers-guide enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/143[#143 Add ITU document type: Supplement enhancement] +
@@ -148,9 +140,8 @@ https://metanorma.github.io/mn-samples-iho/documents/s5-guidelines.xml[XML]
 | IHO | Draft | | N | N | N |
 
 7+|Tasks: +
-https://github.com/metanorma/metanorma-iho/issues/5[#5 Implement desired IHO citation format (of IHO documents and other documents) enhancement] +
-https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement] +
-https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRINCIPLES AND PROCEDURES FOR MAKING CHANGES TO IHO TECHNICAL STANDARDS AND SPECIFICATIONS enhancement]
+https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement]
+
 
 | NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page] | Y | Y | N | Not Found
 
@@ -172,17 +163,13 @@ https://github.com/metanorma/metanorma-iho/issues/2[#2 IHO resolution 2/2007 PRI
 
 7+| Tasks: +
 https://github.com/metanorma/mn-native-pdf-nist/issues/27[#27 Retired cover page broken?] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/26[#26 Times New Roman font issue (critical)] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/25[#25 Footnote bar overlapping with sidebox] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/23[#23 Remaining issues of NIST CSWP (continued from #4)] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/22[#22 Remaining issues of "NIST 800-116r1" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/21[#21 Remaining issues of "NIST 800-53r4" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/20[#20 Remaining issues of "NIST 800-90B" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/19[#19 Remaining issues of "NIST 800-126r3" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/18[#18 Remaining issues of "NIST.SP.800-90B" (continued from #4)] +
 https://github.com/metanorma/mn-native-pdf-nist/issues/17[#17 Remaining issues of "NIST SP 800-126 Revision 3" (continued from #4)] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/4[#4 Review NIST document output] +
-https://github.com/metanorma/mn-native-pdf-nist/issues/1[#1 Additional NIST PDF cover pages according to status]
+https://github.com/metanorma/mn-native-pdf-nist/issues/4[#4 Review NIST document output]
 
 | CalConnect | PUB | | Y | Y | Y | Not Found
 
@@ -251,13 +238,8 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.doc[DOC],
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-ogc/issues/147[#147 OGC support of authors and URLs in references enhancement] +
 link:https://github.com/metanorma/metanorma-ogc/issues/146[#146 Review and confirm OGC branding/font design on print/online enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/121[#121 Document OGC document identifier practices on metanorma.com enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/120[#120 Allow citing draft OGC documents (as references and citations) enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/104[#104 From OGC: pending update to document stages enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/103[#103 From OGC: keywords, submitting organizations and submitters only support structured data] +
-https://github.com/metanorma/metanorma-ogc/issues/102[#102 From OGC: citations to OGC documents will display editor's names enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/46[#46 Apply OGC reference rendering style in references enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/41[#41 Integrate with Relaton, asciidoctor-bibilography enhancement] +
 https://github.com/metanorma/metanorma-ogc/issues/34[#34 Terms and definitions: allow authors to import a term from a glossary enhancement] +
@@ -311,8 +293,6 @@ https://metanorma.github.io/mn-samples-un/documents/ECE_TRADE_C_CEFACT_2019_22_R
 https://metanorma.github.io/mn-samples-un/documents/ECE_TRADE_C_CEFACT_2019_22_REV1.xml[XML]
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-un/issues/61[\#61 Format discrepancies in Recommendation template respect to original source enhancement] +
-link:https://github.com/metanorma/metanorma-un/issues/54[#54 Footnotes don't work in the main title bug] +
 link:https://github.com/metanorma/metanorma-un/issues/50[#50 Provide proper UN location bug] +
 link:https://github.com/metanorma/metanorma-un/issues/9[#9 Ensuring correct "official" styling enhancement]
 
