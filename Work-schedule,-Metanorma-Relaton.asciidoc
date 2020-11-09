@@ -54,7 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. lutaml/lutaml-uml#52. implement support for ISO EXPRESS files, lutaml-uml
+. Migrate CalConnect/csd-digital-addresses from datamodel yaml files to lutaml files and lutaml macroses
 . metanorma/mn-plugin-datastruct#2 Support JSON structure parsing, add jsonpath support json2text macro
 | Nermina 
 a|
