@@ -54,7 +54,7 @@ a|
 . Add 2018 resolutions data -> First pass delivered. Waiting for PR review and merge approval.
 | Mikl
 a|
-. metanorma/metanorma#142 - Collections need to force all anchors in documents they include to be unique
+. lutaml/lutaml.org#2 write new documentation for lutaml.org site
 | Nermina 
 a|
 . Converting ITU STL
