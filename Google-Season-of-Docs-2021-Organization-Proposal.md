@@ -2,12 +2,18 @@
 
 ## About Metanorma 
 
-Metanorma is an open-source, freely-licensed authoring framework for writing and publishing standardized documents with a focus on semantic authoring. It has been used by international standardization bodies such as ISO, IEC, ITU, IETF, CalConnect etc. Its core model has been adopted by the ISO 36100 standard, as well as in ISO 36200 and ISO 36300. Its primary users are contributors in the standardization community who develop international standards in a wide range of industries such as manufacturing, technology, food safety, and healthcare. Metanorma is composed of several specifications and software implementations. It was named winner of two Gold Stevie Awards for “Best New Semantic Technology Platform, Tools and Applications”, and “Best New Scholarly Publishing Information Solution”. The core engine and its variation flavors for different output formats are being developed as open-source projects hosted on GitHub. At the moment, 219 repositories are being developed and maintained under the MIT license.
+[Metanorma](https://www.metanorma.org) is an open-source, freely-licensed authoring framework for writing and publishing machine-readable, semantic standards. Semantic standards preserve the intent of the standards author to be understood by the standards reader without potential corruption in meaning.
+
+Metanorma is used by standards authors among leading standards development organizations (SDOs), including ISO, IEC, ITU and IETF, industry standards bodies such as OGC and CalConnect, as well as federal agencies like NIST. These authors use Metanorma to create standards across broad swathes of industries: from smart manufacturing to geographic information, internet technology to health and safety.
+
+Metanorma has been named with two Gold [Stevie Awards](http://stevieawards.com/iba) for “Best New Semantic Technology Platform, Tools and Applications”, and “Best New Scholarly Publishing Information Solution”. Its core information models have been adopted by ISO in the international standard ISO 36100 (“Standardization documents — Document metamodel”), which is currently under development. 
+
+Internally, the framework is composed of a core engine with extensions for every SDO (called “flavors”). The core engine, variation flavors and its plugins are all available as open-source projects hosted on [GitHub](https://github.com/metanorma). At the moment, 219 repositories are being developed and maintained under an open-source license.
 
 ## Project description
 
 ### Current status
-There are numerous guides / documents under the project. Each document provides specific details for its part, e.g., the specification of the Metanorma document models and the technical guide of the core engine.
+The Metanorma project hosts numerous [blog posts](https://www.metanorma.org/blog/), [guides and reference documents](https://www.metanorma.org/specs/) under the project. Each document provides specific details for its part, e.g., the specification of the Metanorma document models and the technical guide of the core engine.
  
 ### Identified issues
 * There is no authoring guide for the project. Visitors often do not know where to start as they get confused by the number of repositories and specifications at the first glance.
@@ -65,7 +71,7 @@ We would consider the project successful if, after the publication of the author
 
 |Item|Amount|Running Total|Notes/justifications|
 |---|---|---|---|
-|Technical writer|4,800.00|4,800.00|Estimated a total of 80 hours @ $60/hour|
+|Technical writer|4,800.00|4,800.00||
 |Project T-shirts (with shipping)|200|5,000.00||
 ||TOTAL|5,000.00|
 
