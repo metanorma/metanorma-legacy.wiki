@@ -49,7 +49,7 @@ Number of inquiries (quarterly)
 When the visitors cannot find answers to their questions in the documents, they may send inquiries (on GitHub/email) to the project team. The new authoring guide can be proven useful if this number drops.
  
 We would consider the project successful if, after the publication of the authoring guide:
-1. The number of views of the guide is at least 30% of the number of views of the document with the most views under the Metanorma project.
+1. The number of views of the new guide is at least 30% of the number of views of the document with the most views under the Metanorma project.
 1. Decrease in the number of inquiries by 10%.
  
 ## Project schedule
