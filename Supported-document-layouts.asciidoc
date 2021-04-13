@@ -51,11 +51,14 @@ https://metanorma.github.io/mn-samples-iso/documents/amendment/rice-amd.final.xm
 | ISO | Amendment/Corrigenda | https://github.com/metanorma/metanorma-iso/issues/345[source] | N | N | N |
 
 7+| Tasks: +
+link:https://github.com/metanorma/metanorma-iso/issues/483[#483 expressir causing GitHub Actions problems for metanorma-iso] +
+link:https://github.com/metanorma/metanorma-iso/issues/474[#474 "ISO Directives Part 1" reference showing as "ISO 1" bug] +
+link:https://github.com/metanorma/metanorma-iso/issues/473[#473 Support "vocabulary documents" as per ISO house style enhancement] +
+link:https://github.com/metanorma/metanorma-iso/issues/472[#472 Investigate compliance with "ISO house style" enhancement] +
+link:https://github.com/metanorma/metanorma-iso/issues/434[#434 PDF: ISO Rice (Chinese) review bug] +
+link:https://github.com/metanorma/metanorma-iso/issues/387[#387 ISO amendment: Generating titles of updated document bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/327[#327 Questions on values in ISO when document header is parsed as Hash enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/321[#321 Broken part title in bibliography with "ISO/IEC 8824-1" bug] +
-link:https://github.com/metanorma/metanorma-iso/issues/318[#318 Visual differentiation of term references (ISO 704:2009)? question] +
-link:https://github.com/metanorma/metanorma-iso/issues/309[#309 Non-English language support in ISO is incomplete] +
-link:https://github.com/metanorma/metanorma-iso/issues/300[#300 Non-English language issues with generated MN XML Table of Contents bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/294[#294 Elimination of post-editing Word: Formula and paragraph layout in "Notes to entry" bug] +
 link:https://github.com/metanorma/metanorma-iso/issues/264[#264 Word: manual editing needed enhancement] +
 link:https://github.com/metanorma/metanorma-iso/issues/196[#196 Applying the BasicDoc Change model for individual changes enhancement] +
