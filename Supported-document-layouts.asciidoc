@@ -108,19 +108,23 @@ https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.pdf[PD
 https://metanorma.github.io/mn-samples-itu/documents/T-RES-T.1-2016-MSW-E.xml[XML]
 
 7+| Tasks: +
-https://github.com/metanorma/metanorma-itu/issues/133[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations] +
+link:https://github.com/metanorma/metanorma-itu/issues/282[#282 Word: Draft indication in header and footer for draft documents (ITU J.1108) bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/281[#281 Word: Keep capitals in the first keyword (ITU J.1108) bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/279[#279 Supporting numeric reference tags in ITU-T Recommendations enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/277[#277 Support ITU Recommendation document identifier to have parts (ITU-T G.650.1) bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/274[#274 i18n for Arabic enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/262[#262 Add document types: question, handbook enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/261[#261 Move citation rendering to Presentation XML enhancement] +
+link:https://github.com/metanorma/metanorma-itu/issues/259[#259 Comparison for T-SP-RR.25.1-2018 service-publication type against original help wanted] +
+link:https://github.com/metanorma/metanorma-itu/issues/258[#258 ITU HTML cover page issues: wrong title font, logo too large, pre-published message in wrong location bug] +
+link:https://github.com/metanorma/metanorma-itu/issues/219[#219 Numbering objects in ITU documents] +
+link:https://github.com/metanorma/metanorma-itu/issues/216[#216 Cross-referencing equations question] +
 link:https://github.com/metanorma/metanorma-itu/issues/201[#201 ITU D.19 recommendation style question] +
-link:https://github.com/metanorma/metanorma-itu/issues/190[#190 Word: Generating a colon before/after the [.source]] +
 link:https://github.com/metanorma/metanorma-itu/issues/148[#148 Add ITU document type: service-publication enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/147[#147 Add ITU document type: Joint ITU ISO/IEC "common text" enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/145[#145 Add ITU document type: technical-paper enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/144[#144 Add ITU document type: implementers-guide enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/143[#143 Add ITU document type: Supplement enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/133[#133 Differences in ITU-T Resolution 1 vs. ITU-T recommendations enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/123[#123 From ITU: potential ePub output enhancement] +
 link:https://github.com/metanorma/metanorma-itu/issues/106[#106 Inconsistency in table headings in Y.3507 question] +
-link:https://github.com/metanorma/metanorma-itu/issues/88[#88 Add ITU document type: "Resolution" enhancement] +
-link:https://github.com/metanorma/metanorma-itu/issues/13[#13 Add pre-publication `docstages`s question] +
+link:https://github.com/metanorma/metanorma-itu/issues/13[#13 Add pre-publication docstagess question] +
 link:https://github.com/metanorma/metanorma-itu/issues/5[#5 Metanorma-ITU should support all 6 ITU official languages enhancement]
 
 | IHO | Standard | https://github.com/metanorma/mn-samples-iho/blob/master/reference-docs/b-12/B_12_Ed2.0.3_2020.pdf[Source] | Y | Y | N |
