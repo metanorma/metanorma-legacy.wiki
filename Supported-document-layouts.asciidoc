@@ -299,10 +299,7 @@ link:https://github.com/metanorma/metanorma-un/issues/9[#9 Ensuring correct "off
 | GB | all | | Y | Y | N | https://metanorma.github.io/mn-samples-gb/[Docs Available]
 
 7+|Tasks: +
-link:https://github.com/metanorma/metanorma-gb/issues/128[#128 Introduce document title field into XML enhancement] +
-link:https://github.com/metanorma/metanorma-gb/issues/83[#83 Colophon enhancement] +
-link:https://github.com/metanorma/metanorma-gb/issues/73[#73 Deal with translated bibliographic titles enhancement] +
-link:https://github.com/metanorma/metanorma-gb/issues/55[#55 Tag cover page elements with language code bug] +
-link:https://github.com/metanorma/metanorma-gb/issues/20[#20 Native `zh` commands for AsciiDoc enhancement]
+link:https://github.com/metanorma/metanorma-gb/issues/148[#148 Instead of SimSun and SimHei, replace with SimSun-18030 and YaHei]
+
 
 |===
