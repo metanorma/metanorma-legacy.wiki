@@ -238,12 +238,15 @@ https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.doc[DOC],
 https://metanorma.github.io/mn-native-pdf/documents/ogc-10-091r3.pdf[PDF]
 
 7+|Tasks: +
+link:https://github.com/metanorma/metanorma-ogc/issues/218[#218 Move citation rendering to Presentation XML enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/217[#217 Encode OGC CityGML 3.0 document in Metanorma as EA/LutaML integration example enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/184[#184 references for joint publications enhancement question] +
+link:https://github.com/metanorma/metanorma-ogc/issues/153[#153 Model-based standard (OpenAPI) enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/152[#152 Structured/semantic revision history enhancement] +
 link:https://github.com/metanorma/metanorma-ogc/issues/146[#146 Review and confirm OGC branding/font design on print/online enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/120[#120 Allow citing draft OGC documents (as references and citations) enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/46[#46 Apply OGC reference rendering style in references enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/41[#41 Integrate with Relaton, asciidoctor-bibilography enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/34[#34 Terms and definitions: allow authors to import a term from a glossary enhancement] +
-https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using WorldWeatherSymbols in Metanorma enhancement]
+link:https://github.com/metanorma/metanorma-ogc/issues/46[#46 Apply OGC reference rendering style in references enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/34[#34 Terms and definitions: allow authors to import a term from a glossary enhancement] +
+link:https://github.com/metanorma/metanorma-ogc/issues/24[#24 Possibility of using WorldWeatherSymbols in Metanorma enhancement]
 
 | IETF | all | | Y (via xml2rfc) | N/A | Y (via xml2rfc) | Not Found
 
