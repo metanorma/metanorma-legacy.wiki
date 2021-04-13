@@ -140,7 +140,11 @@ https://metanorma.github.io/mn-samples-iho/documents/s5-guidelines.xml[XML]
 | IHO | Draft | | N | N | N |
 
 7+|Tasks: +
-https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement]
+link:https://github.com/metanorma/metanorma-iho/issues/24[#24 Query on IHO boilerplate inconsistencies bug] +
+link:https://github.com/metanorma/metanorma-iho/issues/21[#21 IHO M-1 regulation: numbering styles/cross-referencing issue question] +
+link:https://github.com/metanorma/metanorma-iho/issues/15[#15 Consistent treatment of IHO Revision/Document history enhancement] +
+link:https://github.com/metanorma/metanorma-iho/issues/13[#13 Annex wrongly numbered in Metanorma-IHO bug] +
+link:https://github.com/metanorma/metanorma-iho/issues/4[#4 Enabling joint publication enhancement]
 
 
 | NIST | draft-internal | https://gitlab.com/metanorma/mn-samples-nist/-/raw/master/reference-docs/covers/internal-draft-cover.docx[Cover page] | Y | Y | N | Not Found
