@@ -1,0 +1,65 @@
+= Roadmap, April 2023
+
+== 1. Model based standards
+
+* OGC: UML, Enterprise Architect, XMI
+* NIST: ISO 10303, OSCAL
+**  ** ISO 10303: End 2023**
+**  ** OSCAL: Hasan, presentation end May 2023; ISO 27002 (incorporates OSCAL as model via Liquid); NIST 800-53 (liquid) **
+** Hasan to move away from Liquid to a Metanorma plugin parsing OSCAL, and generating Metanorma Asciidoc
+* ISO: XSD, Express
+* BIPM: ISO/IEC 80000, with Units to be updated to refer to BIPM digital reference system
+** **2 years time scale**
+
+
+== 2. National Adoptions
+  
+* All national adoptions are adoptions of ISO/IEC, or CEN/CENELEC, which derive from ISO/IEC
+* Adoptions need to be less ad hoc than they have been so far for BSI
+* Motivates developing `embed:[]`, and "stitch"-mode collections (preface + bilingual text A+B, of which A is the original standard and B its translation)
+
+== 3. Collections
+
+* ISO 10303
+* BSI, as part of the general advocacy of adoption of Metanorma by BSI's print division, building on existing collections 
+
+
+== 4. Customisability, new flavours
+  
+* NIST CAXIF: want a new flavour, to publish EXPRESS docs and non-MDA docs
+* Customisability of flavours: skinning, configurability of sections 
+* Guidance to make it easier to use metanorma-generic with skinning
+
+== 5. Integration with external structured data sources 
+
+* Aim to generate native Metanorma Asciidoc out of data
+** Presentation of data structures: not so much because of the power of rendering, as the ability to process arbitrary input intelligently
+* Liquid plugins
+** Need to get better at making available blocks of prewritten Liquid templates for plugins, e.g. as an externally available library, or as a write-once use-many template in a document 
+** (Asciidoctor preprocessing to capture reusable Liquid templates)
+* Direct integrationm closer to the source data model
+** e.g. glossarist gems, OSCAL parsing gem (see above)
+** Paneron as structured data editor, to manage Relaton definitions
+  
+
+== 6. Semantic web:
+  
+* Linked data in Metanorma: `globalid` parameter, to assign Linked Data URI to arbitrary Metanorma elements
+* Consumption of linked data: that challenge degrades into data integration into Metanorma
+
+== 7. Structured document authoring
+ 
+* Metanorma? Coradoc? Something? to OSCAL, via OSCAL gem.
+
+
+== 8. Localisation/Internationalisation
+
+* Dates
+* Inflection (Russian)
+* ITU: cover pages
+
+== 9. Flavour work
+
+* metanorma-jis (new, with accompanying internationalisation)
+* metanorma-bsi (further elaboration, to flesh out support and encourage adoption)
+* metanorma-cen (brand new, motivated by BSI as source of adoptions)
