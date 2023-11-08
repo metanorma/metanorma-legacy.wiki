@@ -10,7 +10,7 @@ h| Metanorma h| Relaton h| PubID
 | NIST   | https://github.com/metanorma/metanorma-nist/[✅ metanorma-nist] | https://github.com/relaton/relaton-nist/[✅ relaton-nist]   | https://github.com/metanorma/pubid-nist/[✅ pubid-nist]
 | BSI    | https://github.com/metanorma/metanorma-bsi/[✅ metanorma-bsi]   | https://github.com/relaton/relaton-bsi/[✅ relaton-bsi]     | https://github.com/metanorma/pubid-bsi/[✅ pubid-bsi]
 | JIS    | https://github.com/metanorma/metanorma-jis/[✅ metanorma-jis]   | https://github.com/relaton/relaton-jis/[✅ relaton-jis]     | https://github.com/metanorma/pubid-jis/[✅ pubid-jis]
-| BIPM   | https://github.com/metanorma/metanorma-bipm/[✅ metanorma-bipm] | https://github.com/relaton/relaton-bipm/[✅ relaton-bipm]   | ❌
+| BIPM/JCGM | https://github.com/metanorma/metanorma-bipm/[✅ metanorma-bipm] | https://github.com/relaton/relaton-bipm/[✅ relaton-bipm]   | ❌
 | IETF   | https://github.com/metanorma/metanorma-ietf/[✅ metanorma-ietf] | https://github.com/relaton/relaton-ietf/[✅ relaton-ietf]   | ❌
 | IHO    | https://github.com/metanorma/metanorma-iho/[✅ metanorma-iho]   | https://github.com/relaton/relaton-iho/[✅ relaton-iho]     | ❌
 | UN     | https://github.com/metanorma/metanorma-un/[✅ metanorma-un]     | https://github.com/relaton/relaton-un/[✅ relaton-un]       | ❌
