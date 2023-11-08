@@ -1,0 +1,36 @@
+[cols="a,a,a,a"]
+|===
+.2+h| Flavor 3+h| Implementation
+h| Metanorma h| Relaton h| PubID
+
+| ISO    | https://github.com/metanorma/metanorma-iso/[✅ metanorma-iso]   | https://github.com/relaton/relaton-iso/[✅ relaton-iso]     | https://github.com/metanorma/pubid-iso/[✅ pubid-iso]
+| IEC    | https://github.com/metanorma/metanorma-iec/[✅ metanorma-iec]   | https://github.com/relaton/relaton-iec/[✅ relaton-iec]     | https://github.com/metanorma/pubid-iec/[✅ pubid-iec]
+| ITU    | https://github.com/metanorma/metanorma-itu/[✅ metanorma-itu]   | https://github.com/relaton/relaton-itu/[✅ relaton-itu]     | https://github.com/metanorma/pubid-itu/[✅ pubid-itu]
+| IEEE   | https://github.com/metanorma/metanorma-ieee/[✅ metanorma-ieee] | https://github.com/relaton/relaton-ieee/[✅ relaton-ieee]   | https://github.com/metanorma/pubid-ieee/[✅ pubid-ieee]
+| NIST   | https://github.com/metanorma/metanorma-nist/[✅ metanorma-nist] | https://github.com/relaton/relaton-nist/[✅ relaton-nist]   | https://github.com/metanorma/pubid-nist/[✅ pubid-nist]
+| BSI    | https://github.com/metanorma/metanorma-bsi/[✅ metanorma-bsi]   | https://github.com/relaton/relaton-bsi/[✅ relaton-bsi]     | https://github.com/metanorma/pubid-bsi/[✅ pubid-bsi]
+| JIS    | https://github.com/metanorma/metanorma-jis/[✅ metanorma-jis]   | https://github.com/relaton/relaton-jis/[✅ relaton-jis]     | https://github.com/metanorma/pubid-jis/[✅ pubid-jis]
+| BIPM   | https://github.com/metanorma/metanorma-bipm/[✅ metanorma-bipm] | https://github.com/relaton/relaton-bipm/[✅ relaton-bipm]   | ❌
+| IETF   | https://github.com/metanorma/metanorma-ietf/[✅ metanorma-ietf] | https://github.com/relaton/relaton-ietf/[✅ relaton-ietf]   | ❌
+| IHO    | https://github.com/metanorma/metanorma-iho/[✅ metanorma-iho]   | https://github.com/relaton/relaton-iho/[✅ relaton-iho]     | ❌
+| UN     | https://github.com/metanorma/metanorma-un/[✅ metanorma-un]     | https://github.com/relaton/relaton-un/[✅ relaton-un]       | ❌
+| GB     | https://github.com/metanorma/metanorma-gb/[✅ metanorma-gb]     | https://github.com/relaton/relaton-gb/[✅ relaton-gb]       | ❌
+| OGC    | https://github.com/metanorma/metanorma-ogc/[✅ metanorma-ogc]   | https://github.com/relaton/relaton-ogc/[✅ relaton-ogc]     | ❌
+| CalConnect | https://github.com/metanorma/metanorma-cc/[✅ metanorma-cc] | https://github.com/relaton/relaton-calconnect/[✅ relaton-calconnect]     | ❌
+| CSA    | https://github.com/metanorma/metanorma-csa/[✅ metanorma-csa]   | ❌     | ❌
+| Ribose | https://github.com/metanorma/metanorma-ribose/[✅ metanorma-ribose] | ❌     | ❌
+| M3AAWG | https://github.com/metanorma/metanorma-m3aawg/[✅ metanorma-m3aawg] | ❌     | ❌
+| CCSDS  | ❌        | https://github.com/relaton/relaton-ccsds/[✅ relaton-ccsds] | https://github.com/metanorma/pubid-ccsds/[✅ pubid-ccsds]
+| CEN    | ❌        | https://github.com/relaton/relaton-cen/[✅ relaton-cen]     | https://github.com/metanorma/pubid-cen/[✅ pubid-cen]
+| 3GPP   | ❌        | https://github.com/relaton/relaton-3gpp/[✅ relaton-3gpp]   | https://github.com/metanorma/pubid-3gpp/[✅ pubid-3gpp]
+| OASIS  | ❌        | https://github.com/relaton/relaton-oasis/[✅ relaton-oasis] | ❌
+| Ecma   | ❌        | https://github.com/relaton/relaton-ecma/[✅ relaton-ecma]   | ❌
+| CIE    | ❌        | https://github.com/relaton/relaton-cie/[✅ relaton-cie]     | ❌
+| W3C    | ❌        | https://github.com/relaton/relaton-w3c/[✅ relaton-w3c]     | ❌
+| OMG    | ❌        | https://github.com/relaton/relaton-omg/[✅ relaton-omg]     | ❌
+| CEN/CENELEC | ❌   | https://github.com/relaton/relaton-cen/[✅ relaton-cen]     | ❌
+| IANA   | ❌        | https://github.com/relaton/relaton-iana/[✅ relaton-iana]   | ❌
+| XSF    | ❌        | https://github.com/relaton/relaton-xsf/[✅ relaton-xsf]     | ❌
+| ETSI   | ❌        | ❌     | https://github.com/metanorma/pubid-etsi/[✅ pubid-etsi]
+
+|===
